@@ -1,0 +1,271 @@
+/* ==================================================
+   RESET GLOBAL
+================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+}
+
+/* ==================================================
+   BODY GENERAL
+================================================== */
+body {
+
+    background: grey;
+}
+
+/* ==================================================
+   CONTENEDORES PRINCIPALES
+================================================== */
+.contenedor {
+    width: 300px;
+    height: 100vh;
+    max-width: 450px;
+    background: blue;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border-radius: 20px;
+    color: #fff;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.25);
+    animation: fadeIn 0.6s ease;
+    position: absolute;
+    left: 0px;
+}
+
+/* Animación entrada */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* ==================================================
+   TÍTULOS
+================================================== */
+.titulo {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+/* ==================================================
+   BOTONES GENERALES
+================================================== */
+.btn,
+.menu-boton {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+    background: rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.btn:hover,
+.menu-boton:hover {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* Botón peligro */
+.cerrar,
+.btn-eliminar {
+    background: rgba(255, 0, 0, 0.35);
+}
+
+.cerrar:hover,
+.btn-eliminar:hover {
+    background: rgba(255, 0, 0, 0.55);
+}
+
+/* Badge */
+.badge {
+    background: red;
+    color: white;
+    font-size: 12px;
+    padding: 3px 7px;
+    border-radius: 12px;
+}
+
+/* ==================================================
+   LISTA DE CONTACTOS
+================================================== */
+.contacto {
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contacto:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.nombre {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.unidad {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.telefono {
+    font-size: 12px;
+    opacity: 0.75;
+    margin-top: 2px;
+}
+
+/* ==================================================
+   ACCIONES
+================================================== */
+.acciones {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+/* ==================================================
+   CHAT
+================================================== */
+.chat {
+    width: 100%;
+    max-width: 450px;
+    height: 90vh;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+/* HEADER CHAT */
+.header {
+    padding: 15px;
+    background: #0a58ca;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* MENSAJES */
+.mensajes {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    background: #e5efff;
+}
+
+/* Burbuja */
+.msg {
+    padding: 10px 14px;
+    border-radius: 14px;
+    margin-bottom: 8px;
+    max-width: 70%;
+    font-size: 14px;
+    word-wrap: break-word;
+}
+
+/* Enviado */
+.enviado {
+    background: #0a58ca;
+    color: #fff;
+    margin-left: auto;
+    border-bottom-right-radius: 4px;
+}
+
+/* Recibido */
+.recibido {
+    background: #f1f1f1;
+    color: #000;
+    margin-right: auto;
+    border-bottom-left-radius: 4px;
+}
+
+/* ==================================================
+   FORMULARIO CHAT
+================================================== */
+.form {
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+    background: #f7f7f7;
+    border-top: 1px solid #ccc;
+    flex-shrink: 0;
+}
+
+.form input {
+    flex: 1;
+    padding: 10px 14px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+.form button {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: #0a58ca;
+    color: #fff;
+    cursor: pointer;
+}
+
+.app {
+    background: gray;
+    width: 30px;
+    height: 34px;
+    z-index: 3;
+    font-size: 1.5em;
+    border: 1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 15px;
+    top: 10px;
+}
+
+.encabezado_menu {
+    background: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Datos_usuario {
+    background: green;
+}

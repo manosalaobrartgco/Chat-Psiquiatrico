@@ -1,0 +1,4719 @@
+{
+  "iconos": [
+    {
+      "icono": "📂",
+      "nombre": "Abrir archivo",
+      "unicode": "&amp;#x1F4C2;"
+    },
+    {
+      "icono": "📂",
+      "nombre": "Abrir archivo",
+      "unicode": "&amp;#x1F4C2;"
+    },
+    {
+      "icono": "♿",
+      "nombre": "Accesibilidad",
+      "unicode": "&amp;#x267F;"
+    },
+    {
+      "icono": "✅",
+      "nombre": "Aceptar cambios",
+      "unicode": "&amp;#x2705;"
+    },
+    {
+      "icono": "🎼",
+      "nombre": "Acordeón",
+      "unicode": "&amp;#x1F3BC;"
+    },
+    {
+      "icono": "⤾",
+      "nombre": "Actualizar",
+      "unicode": "&amp;#x293E;"
+    },
+    {
+      "icono": "📅",
+      "nombre": "Agenda",
+      "unicode": "&amp;#x1F4C5;"
+    },
+    {
+      "icono": "📅",
+      "nombre": "Agenda premium",
+      "unicode": "&amp;#x1F4C5;"
+    },
+    {
+      "icono": "➕",
+      "nombre": "Agregar",
+      "unicode": "&amp;#x2795;"
+    },
+    {
+      "icono": "💬",
+      "nombre": "Agregar comentario",
+      "unicode": "&amp;#x1F4AC;"
+    },
+    {
+      "icono": "✅",
+      "nombre": "Agregar tarea",
+      "unicode": "&amp;#x2705;"
+    },
+    {
+      "icono": "🦅",
+      "nombre": "Águila",
+      "unicode": "&amp;#x1F985;"
+    },
+    {
+      "icono": "⚠️",
+      "nombre": "Alerta de seguridad",
+      "unicode": "&amp;#x26A0;"
+    },
+    {
+      "icono": "α",
+      "nombre": "Alfa",
+      "unicode": "&amp;#x03B1;"
+    },
+    {
+      "icono": "🧷",
+      "nombre": "Alfiler de seguridad",
+      "unicode": "&amp;#x1F9F7;"
+    },
+    {
+      "icono": "🧬",
+      "nombre": "Algoritmo genético",
+      "unicode": "&amp;#x1F9EC;"
+    },
+    {
+      "icono": "➡️",
+      "nombre": "Alinear a la derecha",
+      "unicode": "&amp;#x27A1;"
+    },
+    {
+      "icono": "📏",
+      "nombre": "Alinear a la izquierda",
+      "unicode": "&amp;#x1F4CF;"
+    },
+    {
+      "icono": "🔴",
+      "nombre": "Alta prioridad",
+      "unicode": "&amp;#x1F534;"
+    },
+    {
+      "icono": "🔊",
+      "nombre": "Altavoz",
+      "unicode": "&amp;#x1F50A;"
+    },
+    {
+      "icono": "🔇",
+      "nombre": "Altavoz apagado",
+      "unicode": "&amp;#x1F507;"
+    },
+    {
+      "icono": "🔇",
+      "nombre": "Altavoz con línea diagonal",
+      "unicode": "&amp;#x1F507;"
+    },
+    {
+      "icono": "🔈",
+      "nombre": "Altavoz con volumen bajo",
+      "unicode": "&amp;#x1F508;"
+    },
+    {
+      "icono": "🆕",
+      "nombre": "Añadir",
+      "unicode": "&amp;#x1F195;"
+    },
+    {
+      "icono": "📝",
+      "nombre": "Añadir item",
+      "unicode": "&amp;#x1F4DD;"
+    },
+    {
+      "icono": "⚓",
+      "nombre": "Ancla",
+      "unicode": "&amp;#x2693;"
+    },
+    {
+      "icono": "∠",
+      "nombre": "Ángulo",
+      "unicode": "&amp;#x2220;"
+    },
+    {
+      "icono": "∡",
+      "nombre": "Ángulo medido",
+      "unicode": "&amp;#x2221;"
+    },
+    {
+      "icono": "∟",
+      "nombre": "Ángulo recto",
+      "unicode": "&amp;#x221F;"
+    },
+    {
+      "icono": "📔",
+      "nombre": "Anotador blanco",
+      "unicode": "&amp;#x1F4D4;"
+    },
+    {
+      "icono": "📓",
+      "nombre": "Anotador oscuro",
+      "unicode": "&amp;#x1F4D3;"
+    },
+    {
+      "icono": "📡",
+      "nombre": "Antena de telecomunicaciones",
+      "unicode": "&amp;#x1F4E1;"
+    },
+    {
+      "icono": "📡",
+      "nombre": "Antena parabólica",
+      "unicode": "&amp;#x1F4E1;"
+    },
+    {
+      "icono": "📡",
+      "nombre": "Antena satelital",
+      "unicode": "&amp;#x1F4E1;"
+    },
+    {
+      "icono": "⇄",
+      "nombre": "API REST",
+      "unicode": "&amp;#x21C4;"
+    },
+    {
+      "icono": "📊",
+      "nombre": "Aprendizaje automático",
+      "unicode": "&amp;#x1F4CA;"
+    },
+    {
+      "icono": "≈",
+      "nombre": "Aproximado",
+      "unicode": "&amp;#x2248;"
+    },
+    {
+      "icono": "≈",
+      "nombre": "Aproximado",
+      "unicode": "&amp;#x2248;"
+    },
+    {
+      "icono": "🌳",
+      "nombre": "Árbol",
+      "unicode": "&amp;#x1F333;"
+    },
+    {
+      "icono": "🗂️",
+      "nombre": "Archivador",
+      "unicode": "&amp;#x1F5C2;"
+    },
+    {
+      "icono": "🗄️",
+      "nombre": "Archivador vertical",
+      "unicode": "&amp;#x1F5C4;"
+    },
+    {
+      "icono": "🗜️",
+      "nombre": "Archivo comprimido (tornillo)",
+      "unicode": "&amp;#x1F5DC;"
+    },
+    {
+      "icono": "🌈",
+      "nombre": "Arco iris",
+      "unicode": "&amp;#x1F308;"
+    },
+    {
+      "icono": "@",
+      "nombre": "Arroba",
+      "unicode": "&amp;#x0040;"
+    },
+    {
+      "icono": "🎙️",
+      "nombre": "Asistente virtual",
+      "unicode": "&amp;#x1F399;&amp;#xFE0F;"
+    },
+    {
+      "icono": "🧹",
+      "nombre": "Aspiradora",
+      "unicode": "&amp;#x1F9F9;"
+    },
+    {
+      "icono": "⎔",
+      "nombre": "Assembly",
+      "unicode": "&amp;#x2394;"
+    },
+    {
+      "icono": "🔼",
+      "nombre": "Aumentar tamaño de fuente",
+      "unicode": "&amp;#x1F53C;"
+    },
+    {
+      "icono": "🎧",
+      "nombre": "Auriculares",
+      "unicode": "&amp;#x1F3A7;"
+    },
+    {
+      "icono": "⊢",
+      "nombre": "Autenticación",
+      "unicode": "&amp;#x22A2;"
+    },
+    {
+      "icono": "🔄",
+      "nombre": "Automatización",
+      "unicode": "&amp;#x1F504;"
+    },
+    {
+      "icono": "🚗",
+      "nombre": "Automóvil",
+      "unicode": "&amp;#x1F697;"
+    },
+    {
+      "icono": "⏩",
+      "nombre": "Avance rápido",
+      "unicode": "&amp;#x23E9;"
+    },
+    {
+      "icono": "▶",
+      "nombre": "Avanzar / Play",
+      "unicode": "&amp;#x25B6;"
+    },
+    {
+      "icono": "✈️",
+      "nombre": "Avión",
+      "unicode": "&amp;#x2708;"
+    },
+    {
+      "icono": "⚒",
+      "nombre": "Backend",
+      "unicode": "&amp;#x2692;"
+    },
+    {
+      "icono": "🟢",
+      "nombre": "Baja prioridad",
+      "unicode": "&amp;#x1F7E2;"
+    },
+    {
+      "icono": "⚖️",
+      "nombre": "Balanza de la justicia",
+      "unicode": "&amp;#x2696;"
+    },
+    {
+      "icono": "🐋",
+      "nombre": "Ballena",
+      "unicode": "&amp;#x1F40B;"
+    },
+    {
+      "icono": "🏀",
+      "nombre": "Balón de baloncesto",
+      "unicode": "&amp;#x1F3C0;"
+    },
+    {
+      "icono": "⚽",
+      "nombre": "Balón de fútbol",
+      "unicode": "&amp;#x26BD;"
+    },
+    {
+      "icono": "🏀",
+      "nombre": "Baloncesto",
+      "unicode": "&amp;#x1F3C0;"
+    },
+    {
+      "icono": "📥",
+      "nombre": "Bandera de entrada",
+      "unicode": "&amp;#x1F4E5;"
+    },
+    {
+      "icono": "📤",
+      "nombre": "Bandera de salida",
+      "unicode": "&amp;#x1F4E4;"
+    },
+    {
+      "icono": "🚩",
+      "nombre": "Bandera marcador",
+      "unicode": "&amp;#x1F6A9;"
+    },
+    {
+      "icono": "🚢",
+      "nombre": "Barco",
+      "unicode": "&amp;#x1F6A2;"
+    },
+    {
+      "icono": "⛵",
+      "nombre": "Barco de vela",
+      "unicode": "&amp;#x26F5;"
+    },
+    {
+      "icono": "/",
+      "nombre": "Barra diagonal",
+      "unicode": "&amp;#x002F;"
+    },
+    {
+      "icono": "/",
+      "nombre": "Barra diagonal",
+      "unicode": "&amp;#x002F;"
+    },
+    {
+      "icono": "\\",
+      "nombre": "Barra invertida",
+      "unicode": "&amp;#x005C;"
+    },
+    {
+      "icono": "|",
+      "nombre": "Barra vertical",
+      "unicode": "&amp;#x007C;"
+    },
+    {
+      "icono": "|",
+      "nombre": "Barra vertical",
+      "unicode": "&amp;#x007C;"
+    },
+    {
+      "icono": "⛁",
+      "nombre": "Base de datos",
+      "unicode": "&amp;#x26C1;"
+    },
+    {
+      "icono": "🗄️",
+      "nombre": "Base de datos",
+      "unicode": "&amp;#x1F5C4;"
+    },
+    {
+      "icono": "💾",
+      "nombre": "Base de datos de entrenamiento",
+      "unicode": "&amp;#x1F4BE;"
+    },
+    {
+      "icono": "🔋",
+      "nombre": "Batería",
+      "unicode": "&amp;#x1F50B;"
+    },
+    {
+      "icono": "🪫",
+      "nombre": "Batería baja",
+      "unicode": "&amp;#x1FAAB;"
+    },
+    {
+      "icono": "🔋",
+      "nombre": "Batería llena",
+      "unicode": "&amp;#x1F50B;"
+    },
+    {
+      "icono": "⚾",
+      "nombre": "Béisbol",
+      "unicode": "&amp;#x26BE;"
+    },
+    {
+      "icono": "β",
+      "nombre": "Beta",
+      "unicode": "&amp;#x03B2;"
+    },
+    {
+      "icono": "🚲",
+      "nombre": "Bicicleta",
+      "unicode": "&amp;#x1F6B2;"
+    },
+    {
+      "icono": "🗒️",
+      "nombre": "Bloc de notas",
+      "unicode": "&amp;#x1F5D2;"
+    },
+    {
+      "icono": "📔",
+      "nombre": "Bloc notas pequeño",
+      "unicode": "&amp;#x1F4D4;"
+    },
+    {
+      "icono": "💬",
+      "nombre": "Bocadillo de diálogo",
+      "unicode": "&amp;#x1F4AC;"
+    },
+    {
+      "icono": "🖊️",
+      "nombre": "Bolígrafo",
+      "unicode": "&amp;#x1F58A;"
+    },
+    {
+      "icono": "🛍️",
+      "nombre": "Bolsa de papeles",
+      "unicode": "&amp;#x1F6CD;"
+    },
+    {
+      "icono": "💡",
+      "nombre": "Bombilla",
+      "unicode": "&amp;#x1F4A1;"
+    },
+    {
+      "icono": "⌫",
+      "nombre": "Borrar",
+      "unicode": "&amp;#x232B;"
+    },
+    {
+      "icono": "⏭️",
+      "nombre": "Botón de avance rápido",
+      "unicode": "&amp;#x23ED;"
+    },
+    {
+      "icono": "⏸️",
+      "nombre": "Botón de pausa",
+      "unicode": "&amp;#x23F8;"
+    },
+    {
+      "icono": "▶️",
+      "nombre": "Botón de reproducción",
+      "unicode": "&amp;#x25B6;"
+    },
+    {
+      "icono": "⏮️",
+      "nombre": "Botón de retroceso",
+      "unicode": "&amp;#x23EE;"
+    },
+    {
+      "icono": "⏽",
+      "nombre": "Botón encendido",
+      "unicode": "&amp;#x23FD;"
+    },
+    {
+      "icono": "🥊",
+      "nombre": "Boxeo",
+      "unicode": "&amp;#x1F94A;"
+    },
+    {
+      "icono": "↻",
+      "nombre": "Bucle",
+      "unicode": "&amp;#x21BB;"
+    },
+    {
+      "icono": "🐂",
+      "nombre": "Buey",
+      "unicode": "&amp;#x1F402;"
+    },
+    {
+      "icono": "🐃",
+      "nombre": "Búfalo",
+      "unicode": "&amp;#x1F403;"
+    },
+    {
+      "icono": "🦉",
+      "nombre": "Búho",
+      "unicode": "&amp;#x1F989;"
+    },
+    {
+      "icono": "📟",
+      "nombre": "Buscapersonas",
+      "unicode": "&amp;#x1F4DF;"
+    },
+    {
+      "icono": "🔎",
+      "nombre": "Buscar texto",
+      "unicode": "&amp;#x1F50E;"
+    },
+    {
+      "icono": "📫",
+      "nombre": "Buzón",
+      "unicode": "&amp;#x1F4EB;"
+    },
+    {
+      "icono": "📬",
+      "nombre": "Buzón de correo",
+      "unicode": "&amp;#x1F4EC;"
+    },
+    {
+      "icono": "📮",
+      "nombre": "Buzón postal",
+      "unicode": "&amp;#x1F4EE;"
+    },
+    {
+      "icono": "©",
+      "nombre": "C",
+      "unicode": "&amp;#x00A9;"
+    },
+    {
+      "icono": "©",
+      "nombre": "C",
+      "unicode": "&amp;#x00A9;"
+    },
+    {
+      "icono": "♯",
+      "nombre": "C#",
+      "unicode": "&amp;#x266F;"
+    },
+    {
+      "icono": "♯",
+      "nombre": "C#",
+      "unicode": "&amp;#x266F;"
+    },
+    {
+      "icono": "⊕",
+      "nombre": "C++",
+      "unicode": "&amp;#x2295;"
+    },
+    {
+      "icono": "⊕",
+      "nombre": "C++",
+      "unicode": "&amp;#x2295;"
+    },
+    {
+      "icono": "🐴",
+      "nombre": "Caballo",
+      "unicode": "&amp;#x1F434;"
+    },
+    {
+      "icono": "🔌",
+      "nombre": "Cable de conexión",
+      "unicode": "&amp;#x1F50C;"
+    },
+    {
+      "icono": "🔌",
+      "nombre": "Cable de red",
+      "unicode": "&amp;#x1F50C;"
+    },
+    {
+      "icono": "🪫",
+      "nombre": "Cable USB",
+      "unicode": "&amp;#x1FAAB;"
+    },
+    {
+      "icono": "🐐",
+      "nombre": "Cabra",
+      "unicode": "&amp;#x1F410;"
+    },
+    {
+      "icono": "🌵",
+      "nombre": "Cactus",
+      "unicode": "&amp;#x1F335;"
+    },
+    {
+      "icono": "☕",
+      "nombre": "Café",
+      "unicode": "&amp;#x2615;"
+    },
+    {
+      "icono": "🫘",
+      "nombre": "Cafetera",
+      "unicode": "&amp;#x1FAD8;"
+    },
+    {
+      "icono": "🗃️",
+      "nombre": "Caja archivadora",
+      "unicode": "&amp;#x1F5C3;"
+    },
+    {
+      "icono": "🗄️",
+      "nombre": "Caja de archivo (cajón)",
+      "unicode": "&amp;#x1F5C4;"
+    },
+    {
+      "icono": "🧰",
+      "nombre": "Caja de herramientas",
+      "unicode": "&amp;#x1F9F0;"
+    },
+    {
+      "icono": "🧰",
+      "nombre": "Caja de herramientas (lápices)",
+      "unicode": "&amp;#x1F9F0;"
+    },
+    {
+      "icono": "🧮",
+      "nombre": "Calculadora",
+      "unicode": "&amp;#x1F9EE;"
+    },
+    {
+      "icono": "📅",
+      "nombre": "Calendario",
+      "unicode": "&amp;#x1F4C5;"
+    },
+    {
+      "icono": "📷",
+      "nombre": "Cámara",
+      "unicode": "&amp;#x1F4F7;"
+    },
+    {
+      "icono": "🎥",
+      "nombre": "Cámara 3D",
+      "unicode": "&amp;#x1F3A5;"
+    },
+    {
+      "icono": "🎥",
+      "nombre": "Cámara de cine",
+      "unicode": "&amp;#x1F3A5;"
+    },
+    {
+      "icono": "📷",
+      "nombre": "Cámara de fotos",
+      "unicode": "&amp;#x1F4F7;"
+    },
+    {
+      "icono": "📷",
+      "nombre": "Cámara de seguridad",
+      "unicode": "&amp;#x1F4F7;"
+    },
+    {
+      "icono": "📹",
+      "nombre": "Cámara de video",
+      "unicode": "&amp;#x1F4F9;"
+    },
+    {
+      "icono": "📹",
+      "nombre": "Cámara de vídeo",
+      "unicode": "&amp;#x1F4F9;"
+    },
+    {
+      "icono": "🎨",
+      "nombre": "Cambiar color de fuente",
+      "unicode": "&amp;#x1F3A8;"
+    },
+    {
+      "icono": "🐪",
+      "nombre": "Camello",
+      "unicode": "&amp;#x1F42A;"
+    },
+    {
+      "icono": "🚚",
+      "nombre": "Camión",
+      "unicode": "&amp;#x1F69A;"
+    },
+    {
+      "icono": "🔔",
+      "nombre": "Campana",
+      "unicode": "&amp;#x1F514;"
+    },
+    {
+      "icono": "✕",
+      "nombre": "Cancelar",
+      "unicode": "&amp;#x2715;"
+    },
+    {
+      "icono": "╳",
+      "nombre": "Cancelar cruz simple",
+      "unicode": "&amp;#x2573;"
+    },
+    {
+      "icono": "🔒",
+      "nombre": "Candado",
+      "unicode": "&amp;#x1F512;"
+    },
+    {
+      "icono": "🔓",
+      "nombre": "Candado abierto",
+      "unicode": "&amp;#x1F513;"
+    },
+    {
+      "icono": "🔓",
+      "nombre": "Candado abierto",
+      "unicode": "&amp;#x1F513;"
+    },
+    {
+      "icono": "🔒",
+      "nombre": "Candado cerrado",
+      "unicode": "&amp;#x1F512;"
+    },
+    {
+      "icono": "🔒",
+      "nombre": "Candado cerrado",
+      "unicode": "&amp;#x1F512;"
+    },
+    {
+      "icono": "🦀",
+      "nombre": "Cangrejo",
+      "unicode": "&amp;#x1F980;"
+    },
+    {
+      "icono": "🦘",
+      "nombre": "Canguro",
+      "unicode": "&amp;#x1F998;"
+    },
+    {
+      "icono": "😎",
+      "nombre": "Cara con gafas de sol",
+      "unicode": "&amp;#x1F60E;"
+    },
+    {
+      "icono": "😡",
+      "nombre": "Cara enojada",
+      "unicode": "&amp;#x1F621;"
+    },
+    {
+      "icono": "😁",
+      "nombre": "Cara feliz",
+      "unicode": "&amp;#x1F601;"
+    },
+    {
+      "icono": "😭",
+      "nombre": "Cara llorando",
+      "unicode": "&amp;#x1F62D;"
+    },
+    {
+      "icono": "🤔",
+      "nombre": "Cara pensativa",
+      "unicode": "&amp;#x1F914;"
+    },
+    {
+      "icono": "☺",
+      "nombre": "Cara sonriente feliz",
+      "unicode": "&amp;#x263A;"
+    },
+    {
+      "icono": "😲",
+      "nombre": "Cara sorprendida",
+      "unicode": "&amp;#x1F632;"
+    },
+    {
+      "icono": "☹️",
+      "nombre": "Cara triste",
+      "unicode": "&amp;#x2639;"
+    },
+    {
+      "icono": "📁",
+      "nombre": "Carpeta",
+      "unicode": "&amp;#x1F4C1;"
+    },
+    {
+      "icono": "📂",
+      "nombre": "Carpeta abierta",
+      "unicode": "&amp;#x1F4C2;"
+    },
+    {
+      "icono": "📁",
+      "nombre": "Carpeta con estrella",
+      "unicode": "&amp;#x1F4C1;"
+    },
+    {
+      "icono": "🏷️",
+      "nombre": "Carpeta con etiqueta",
+      "unicode": "&amp;#x1F3F7;"
+    },
+    {
+      "icono": "📁",
+      "nombre": "Carpeta importante",
+      "unicode": "&amp;#x1F4C1;"
+    },
+    {
+      "icono": "📂",
+      "nombre": "Carpeta urgente",
+      "unicode": "&amp;#x1F4C2;"
+    },
+    {
+      "icono": "🛒",
+      "nombre": "Carrito de compras",
+      "unicode": "&amp;#x1F6D2;"
+    },
+    {
+      "icono": "💌",
+      "nombre": "Carta de amor",
+      "unicode": "&amp;#x1F48C;"
+    },
+    {
+      "icono": "🏠",
+      "nombre": "Casa",
+      "unicode": "&amp;#x1F3E0;"
+    },
+    {
+      "icono": "📼",
+      "nombre": "Casete de música",
+      "unicode": "&amp;#x1F4FC;"
+    },
+    {
+      "icono": "🦫",
+      "nombre": "Castor",
+      "unicode": "&amp;#x1F9AB;"
+    },
+    {
+      "icono": "🌊",
+      "nombre": "Cataratas del Iguazú",
+      "unicode": "&amp;#x1F30A;"
+    },
+    {
+      "icono": "📀",
+      "nombre": "CD",
+      "unicode": "&amp;#x1F4C0;"
+    },
+    {
+      "icono": "💿",
+      "nombre": "CD/DVD",
+      "unicode": "&amp;#x1F4BF;"
+    },
+    {
+      "icono": "🦓",
+      "nombre": "Cebra",
+      "unicode": "&amp;#x1F993;"
+    },
+    {
+      "icono": "📍",
+      "nombre": "Centrar texto",
+      "unicode": "&amp;#x1F4CD;"
+    },
+    {
+      "icono": "⚙️",
+      "nombre": "Centro de configuración",
+      "unicode": "&amp;#x2699;"
+    },
+    {
+      "icono": "🏢",
+      "nombre": "Centro de datos",
+      "unicode": "&amp;#x1F3E2;"
+    },
+    {
+      "icono": "🐖",
+      "nombre": "Cerdo",
+      "unicode": "&amp;#x1F416;"
+    },
+    {
+      "icono": "🧠",
+      "nombre": "Cerebro",
+      "unicode": "&amp;#x1F9E0;"
+    },
+    {
+      "icono": "🧠",
+      "nombre": "Cerebro artificial",
+      "unicode": "&amp;#x1F9E0;"
+    },
+    {
+      "icono": "❌",
+      "nombre": "Cerrar botón rojo",
+      "unicode": "&amp;#x274C;"
+    },
+    {
+      "icono": "❎",
+      "nombre": "Cerrar botón verde",
+      "unicode": "&amp;#x274E;"
+    },
+    {
+      "icono": "×",
+      "nombre": "Cerrar clásico X",
+      "unicode": "&amp;#x00D7;"
+    },
+    {
+      "icono": "✚",
+      "nombre": "Cerrar cruz fina",
+      "unicode": "&amp;#x271A;"
+    },
+    {
+      "icono": "❌",
+      "nombre": "Cerrar documento",
+      "unicode": "&amp;#x274C;"
+    },
+    {
+      "icono": "🗙",
+      "nombre": "Cerrar estilo UI",
+      "unicode": "&amp;#x1F5D9;"
+    },
+    {
+      "icono": "🚪",
+      "nombre": "Cerrar sesión",
+      "unicode": "&amp;#x1F6AA;"
+    },
+    {
+      "icono": "🗕",
+      "nombre": "Cerrar ventana",
+      "unicode": "&amp;#x1F5D5;"
+    },
+    {
+      "icono": "🗗",
+      "nombre": "Cerrar ventana alternativa",
+      "unicode": "&amp;#x1F5D7;"
+    },
+    {
+      "icono": "✘",
+      "nombre": "Cerrar X bold",
+      "unicode": "&amp;#x2718;"
+    },
+    {
+      "icono": "✗",
+      "nombre": "Cerrar X elegante",
+      "unicode": "&amp;#x2717;"
+    },
+    {
+      "icono": "✖",
+      "nombre": "Cerrar X gruesa",
+      "unicode": "&amp;#x2716;"
+    },
+    {
+      "icono": "✕",
+      "nombre": "Cerrar X matemática",
+      "unicode": "&amp;#x2715;"
+    },
+    {
+      "icono": "💬",
+      "nombre": "Chatbot",
+      "unicode": "&amp;#x1F4AC;"
+    },
+    {
+      "icono": "✓",
+      "nombre": "Check",
+      "unicode": "&amp;#x2713;"
+    },
+    {
+      "icono": "✔",
+      "nombre": "Check grueso",
+      "unicode": "&amp;#x2714;"
+    },
+    {
+      "icono": "✔",
+      "nombre": "Check grueso",
+      "unicode": "&amp;#x2714;"
+    },
+    {
+      "icono": "✓",
+      "nombre": "Check lista",
+      "unicode": "&amp;#x2713;"
+    },
+    {
+      "icono": "✓",
+      "nombre": "Check simple",
+      "unicode": "&amp;#x2713;"
+    },
+    {
+      "icono": "✓",
+      "nombre": "Check simple",
+      "unicode": "&amp;#x2713;"
+    },
+    {
+      "icono": "💽",
+      "nombre": "Chip",
+      "unicode": "&amp;#x1F4BD;"
+    },
+    {
+      "icono": "🧠",
+      "nombre": "Chip de IA",
+      "unicode": "&amp;#x1F9E0;"
+    },
+    {
+      "icono": "🚴‍♂️",
+      "nombre": "Ciclismo",
+      "unicode": "&amp;#x1F6B4;"
+    },
+    {
+      "icono": "🌌",
+      "nombre": "Cielo estrellado",
+      "unicode": "&amp;#x1F30C;"
+    },
+    {
+      "icono": "🦌",
+      "nombre": "Ciervo",
+      "unicode": "&amp;#x1F98C;"
+    },
+    {
+      "icono": "🔐",
+      "nombre": "Cifrado de datos",
+      "unicode": "&amp;#x1F510;"
+    },
+    {
+      "icono": "📼",
+      "nombre": "Cinta adhesiva (carrete)",
+      "unicode": "&amp;#x1F4FC;"
+    },
+    {
+      "icono": "🩹",
+      "nombre": "Cinta correctora (curación)",
+      "unicode": "&amp;#x1FA79;"
+    },
+    {
+      "icono": "⚫",
+      "nombre": "Círculo",
+      "unicode": "&amp;#x26AB;"
+    },
+    {
+      "icono": "⚪",
+      "nombre": "Círculo blanco",
+      "unicode": "&amp;#x26AA;"
+    },
+    {
+      "icono": "●",
+      "nombre": "Círculo lleno",
+      "unicode": "&amp;#x25CF;"
+    },
+    {
+      "icono": "∘",
+      "nombre": "Círculo pequeño",
+      "unicode": "&amp;#x2218;"
+    },
+    {
+      "icono": "○",
+      "nombre": "Círculo vacío",
+      "unicode": "&amp;#x25CB;"
+    },
+    {
+      "icono": "🦢",
+      "nombre": "Cisne",
+      "unicode": "&amp;#x1F9A2;"
+    },
+    {
+      "icono": "≡",
+      "nombre": "Clasificar",
+      "unicode": "&amp;#x2261;"
+    },
+    {
+      "icono": "🔑",
+      "nombre": "Clave de acceso",
+      "unicode": "&amp;#x1F511;"
+    },
+    {
+      "icono": "📎",
+      "nombre": "Clip",
+      "unicode": "&amp;#x1F4CE;"
+    },
+    {
+      "icono": "🖇️",
+      "nombre": "Clip doble",
+      "unicode": "&amp;#x1F587;"
+    },
+    {
+      "icono": "🚗",
+      "nombre": "Coche",
+      "unicode": "&amp;#x1F697;"
+    },
+    {
+      "icono": "🐊",
+      "nombre": "Cocodrilo",
+      "unicode": "&amp;#x1F40A;"
+    },
+    {
+      "icono": "🏷️",
+      "nombre": "Código de barras",
+      "unicode": "&amp;#x1F3F7;"
+    },
+    {
+      "icono": "</>",
+      "nombre": "Código fuente",
+      "unicode": "&amp;#x003C;&amp;#x002F;&amp;#x003E;"
+    },
+    {
+      "icono": "📜",
+      "nombre": "Código fuente",
+      "unicode": "&amp;#x1F4DC;"
+    },
+    {
+      "icono": "🔲",
+      "nombre": "Código QR",
+      "unicode": "&amp;#x1F532;"
+    },
+    {
+      "icono": "🚀",
+      "nombre": "Cohete",
+      "unicode": "&amp;#x1F680;"
+    },
+    {
+      "icono": "👥",
+      "nombre": "Colaboración en tiempo real",
+      "unicode": "&amp;#x1F465;"
+    },
+    {
+      "icono": "🏛️",
+      "nombre": "Coliseo",
+      "unicode": "&amp;#x1F3DB;"
+    },
+    {
+      "icono": "\"",
+      "nombre": "Comillas dobles",
+      "unicode": "&amp;#x0022;"
+    },
+    {
+      "icono": "'",
+      "nombre": "Comillas simples",
+      "unicode": "&amp;#x0027;"
+    },
+    {
+      "icono": "📤",
+      "nombre": "Compartir documento",
+      "unicode": "&amp;#x1F4E4;"
+    },
+    {
+      "icono": "⇝",
+      "nombre": "Compilar",
+      "unicode": "&amp;#x21DD;"
+    },
+    {
+      "icono": "💻",
+      "nombre": "Computadora",
+      "unicode": "&amp;#x1F4BB;"
+    },
+    {
+      "icono": "🖥️",
+      "nombre": "Computadora de escritorio",
+      "unicode": "&amp;#x1F5A5;"
+    },
+    {
+      "icono": "💻",
+      "nombre": "Computadora portátil",
+      "unicode": "&amp;#x1F4BB;"
+    },
+    {
+      "icono": "?",
+      "nombre": "Condición",
+      "unicode": "&amp;#x003F;"
+    },
+    {
+      "icono": "🌐",
+      "nombre": "Conectividad",
+      "unicode": "&amp;#x1F310;"
+    },
+    {
+      "icono": "🐰",
+      "nombre": "Conejo",
+      "unicode": "&amp;#x1F430;"
+    },
+    {
+      "icono": "🎉",
+      "nombre": "Confeti",
+      "unicode": "&amp;#x1F389;"
+    },
+    {
+      "icono": "🎮",
+      "nombre": "Consola de videojuegos",
+      "unicode": "&amp;#x1F3AE;"
+    },
+    {
+      "icono": "📋",
+      "nombre": "Consulta",
+      "unicode": "&amp;#x1F4CB;"
+    },
+    {
+      "icono": "📡",
+      "nombre": "Control remoto",
+      "unicode": "&amp;#x1F4E1;"
+    },
+    {
+      "icono": "📘",
+      "nombre": "Controlador de aprendizaje",
+      "unicode": "&amp;#x1F4D8;"
+    },
+    {
+      "icono": "🔄",
+      "nombre": "Convertir a otro formato",
+      "unicode": "&amp;#x1F504;"
+    },
+    {
+      "icono": "📋",
+      "nombre": "Copiar",
+      "unicode": "&amp;#x1F4CB;"
+    },
+    {
+      "icono": "❤️",
+      "nombre": "Corazón",
+      "unicode": "&amp;#x2764;"
+    },
+    {
+      "icono": "💔",
+      "nombre": "Corazón roto",
+      "unicode": "&amp;#x1F494;"
+    },
+    {
+      "icono": "]",
+      "nombre": "Corchete derecho",
+      "unicode": "&amp;#x005D;"
+    },
+    {
+      "icono": "]",
+      "nombre": "Corchete derecho",
+      "unicode": "&amp;#x005D;"
+    },
+    {
+      "icono": "[",
+      "nombre": "Corchete izquierdo",
+      "unicode": "&amp;#x005B;"
+    },
+    {
+      "icono": "[",
+      "nombre": "Corchete izquierdo",
+      "unicode": "&amp;#x005B;"
+    },
+    {
+      "icono": "✉️",
+      "nombre": "Correo",
+      "unicode": "&amp;#x2709;"
+    },
+    {
+      "icono": "📧",
+      "nombre": "Correo electrónico",
+      "unicode": "&amp;#x1F4E7;"
+    },
+    {
+      "icono": "🔵",
+      "nombre": "Cortana (asistente)",
+      "unicode": "&amp;#x1F535;"
+    },
+    {
+      "icono": "✂️",
+      "nombre": "Cortar",
+      "unicode": "&amp;#x2702;"
+    },
+    {
+      "icono": "🖍️",
+      "nombre": "Crayones",
+      "unicode": "&amp;#x1F58D;"
+    },
+    {
+      "icono": "🛠️",
+      "nombre": "Crear",
+      "unicode": "&amp;#x1F6E0;"
+    },
+    {
+      "icono": "✕",
+      "nombre": "Cruz",
+      "unicode": "&amp;#x2715;"
+    },
+    {
+      "icono": "✖",
+      "nombre": "Cruz gruesa",
+      "unicode": "&amp;#x2716;"
+    },
+    {
+      "icono": "✖",
+      "nombre": "Cruz gruesa",
+      "unicode": "&amp;#x2716;"
+    },
+    {
+      "icono": "✕",
+      "nombre": "Cruz simple",
+      "unicode": "&amp;#x2715;"
+    },
+    {
+      "icono": "✕",
+      "nombre": "Cruz simple",
+      "unicode": "&amp;#x2715;"
+    },
+    {
+      "icono": "#",
+      "nombre": "CSS",
+      "unicode": "&amp;#x0023;"
+    },
+    {
+      "icono": "#",
+      "nombre": "CSS",
+      "unicode": "&amp;#x0023;"
+    },
+    {
+      "icono": "≡",
+      "nombre": "CSS3",
+      "unicode": "&amp;#x2261;"
+    },
+    {
+      "icono": "📒",
+      "nombre": "Cuaderno",
+      "unicode": "&amp;#x1F4D2;"
+    },
+    {
+      "icono": "📘",
+      "nombre": "Cuaderno azul",
+      "unicode": "&amp;#x1F4D8;"
+    },
+    {
+      "icono": "📔",
+      "nombre": "Cuaderno decorativo",
+      "unicode": "&amp;#x1F4D4;"
+    },
+    {
+      "icono": "📒",
+      "nombre": "Cuaderno espiral amarillo",
+      "unicode": "&amp;#x1F4D2;"
+    },
+    {
+      "icono": "📙",
+      "nombre": "Cuaderno naranja",
+      "unicode": "&amp;#x1F4D9;"
+    },
+    {
+      "icono": "📔",
+      "nombre": "Cuaderno premium",
+      "unicode": "&amp;#x1F4D4;"
+    },
+    {
+      "icono": "📕",
+      "nombre": "Cuaderno rojo",
+      "unicode": "&amp;#x1F4D5;"
+    },
+    {
+      "icono": "📗",
+      "nombre": "Cuaderno verde",
+      "unicode": "&amp;#x1F4D7;"
+    },
+    {
+      "icono": "▢",
+      "nombre": "Cuadrado",
+      "unicode": "&amp;#x25A2;"
+    },
+    {
+      "icono": "▪",
+      "nombre": "Cuadrado lista",
+      "unicode": "&amp;#x25AA;"
+    },
+    {
+      "icono": "■",
+      "nombre": "Cuadrado lleno",
+      "unicode": "&amp;#x25A0;"
+    },
+    {
+      "icono": "□",
+      "nombre": "Cuadrado vacío",
+      "unicode": "&amp;#x25A1;"
+    },
+    {
+      "icono": "✍️",
+      "nombre": "Cursiva",
+      "unicode": "&amp;#x270D;"
+    },
+    {
+      "icono": "🎲",
+      "nombre": "Dado",
+      "unicode": "&amp;#x1F3B2;"
+    },
+    {
+      "icono": "🎯",
+      "nombre": "Dardo",
+      "unicode": "&amp;#x1F3AF;"
+    },
+    {
+      "icono": "⊗",
+      "nombre": "Debug",
+      "unicode": "&amp;#x2297;"
+    },
+    {
+      "icono": "🐬",
+      "nombre": "Delfín",
+      "unicode": "&amp;#x1F42C;"
+    },
+    {
+      "icono": "Δ",
+      "nombre": "Delta",
+      "unicode": "&amp;#x0394;"
+    },
+    {
+      "icono": "🔎",
+      "nombre": "Depuración",
+      "unicode": "&amp;#x1F50E;"
+    },
+    {
+      "icono": "∂",
+      "nombre": "Derivada parcial",
+      "unicode": "&amp;#x2202;"
+    },
+    {
+      "icono": "📥",
+      "nombre": "Descargar archivo",
+      "unicode": "&amp;#x1F4E5;"
+    },
+    {
+      "icono": "↩️",
+      "nombre": "Deshacer",
+      "unicode": "&amp;#x21A9;"
+    },
+    {
+      "icono": "♦",
+      "nombre": "Diamante",
+      "unicode": "&amp;#x2666;"
+    },
+    {
+      "icono": "≠",
+      "nombre": "Diferente",
+      "unicode": "&amp;#x2260;"
+    },
+    {
+      "icono": "💽",
+      "nombre": "Disco duro",
+      "unicode": "&amp;#x1F4BD;"
+    },
+    {
+      "icono": "💿",
+      "nombre": "Disco óptico",
+      "unicode": "&amp;#x1F4BF;"
+    },
+    {
+      "icono": "🔽",
+      "nombre": "Disminuir tamaño de fuente",
+      "unicode": "&amp;#x1F53D;"
+    },
+    {
+      "icono": "🖲️",
+      "nombre": "Dispositivo USB",
+      "unicode": "&amp;#x1F5B2;"
+    },
+    {
+      "icono": "💾",
+      "nombre": "Disquete",
+      "unicode": "&amp;#x1F4BE;"
+    },
+    {
+      "icono": "÷",
+      "nombre": "División",
+      "unicode": "&amp;#x00F7;"
+    },
+    {
+      "icono": "⮞",
+      "nombre": "Doble flecha derecha gruesa",
+      "unicode": "&amp;#x2B9E;"
+    },
+    {
+      "icono": "⮜",
+      "nombre": "Doble flecha izquierda gruesa",
+      "unicode": "&amp;#x2B9C;"
+    },
+    {
+      "icono": "⇔",
+      "nombre": "Doble implicación",
+      "unicode": "&amp;#x21D4;"
+    },
+    {
+      "icono": "∬",
+      "nombre": "Doble integral",
+      "unicode": "&amp;#x222C;"
+    },
+    {
+      "icono": "👨‍⚕️",
+      "nombre": "Doctor",
+      "unicode": "&amp;#x1F468;&zwj;&amp;#x2695;&amp;#xFE0F;"
+    },
+    {
+      "icono": "🩺",
+      "nombre": "Doctores",
+      "unicode": "&amp;#x1FA7A;"
+    },
+    {
+      "icono": "📜",
+      "nombre": "Documento certificado",
+      "unicode": "&amp;#x1F4DC;"
+    },
+    {
+      "icono": "🖊️",
+      "nombre": "Documento firmado",
+      "unicode": "&amp;#x1F58A;"
+    },
+    {
+      "icono": "🔒",
+      "nombre": "Documento protegido (candado)",
+      "unicode": "&amp;#x1F512;"
+    },
+    {
+      "icono": "🍩",
+      "nombre": "Dona",
+      "unicode": "&amp;#x1F369;"
+    },
+    {
+      "icono": ":",
+      "nombre": "Dos puntos",
+      "unicode": "&amp;#x003A;"
+    },
+    {
+      "icono": "⋯",
+      "nombre": "Dos puntos horizontal",
+      "unicode": "&amp;#x22EF;"
+    },
+    {
+      "icono": "⋮",
+      "nombre": "Dos puntos vertical",
+      "unicode": "&amp;#x22EE;"
+    },
+    {
+      "icono": "🌕",
+      "nombre": "Eclipse lunar",
+      "unicode": "&amp;#x1F315;"
+    },
+    {
+      "icono": "🌑",
+      "nombre": "Eclipse solar",
+      "unicode": "&amp;#x1F311;"
+    },
+    {
+      "icono": "✏️",
+      "nombre": "Editar",
+      "unicode": "&amp;#x270F;"
+    },
+    {
+      "icono": "▶",
+      "nombre": "Ejecutar",
+      "unicode": "&amp;#x25B6;"
+    },
+    {
+      "icono": "🐘",
+      "nombre": "Elefante",
+      "unicode": "&amp;#x1F418;"
+    },
+    {
+      "icono": "⌦",
+      "nombre": "Eliminar",
+      "unicode": "&amp;#x2326;"
+    },
+    {
+      "icono": "📈",
+      "nombre": "Emprendimiento - Crecimiento",
+      "unicode": "&amp;#x1F4C8;"
+    },
+    {
+      "icono": "💰",
+      "nombre": "Emprendimiento - Dinero",
+      "unicode": "&amp;#x1F4B0;"
+    },
+    {
+      "icono": "🏢",
+      "nombre": "Emprendimiento - Empresa",
+      "unicode": "&amp;#x1F3E2;"
+    },
+    {
+      "icono": "🤝",
+      "nombre": "Emprendimiento - Equipo",
+      "unicode": "&amp;#x1F91D;"
+    },
+    {
+      "icono": "💡",
+      "nombre": "Emprendimiento - Idea",
+      "unicode": "&amp;#x1F4A1;"
+    },
+    {
+      "icono": "🚀",
+      "nombre": "Emprendimiento - Lanzamiento",
+      "unicode": "&amp;#x1F680;"
+    },
+    {
+      "icono": "🎯",
+      "nombre": "Emprendimiento - Objetivo",
+      "unicode": "&amp;#x1F3AF;"
+    },
+    {
+      "icono": "🔌",
+      "nombre": "Enchufe",
+      "unicode": "&amp;#x1F50C;"
+    },
+    {
+      "icono": "🔌",
+      "nombre": "Enchufe eléctrico",
+      "unicode": "&amp;#x1F50C;"
+    },
+    {
+      "icono": "⚙️",
+      "nombre": "Engranaje",
+      "unicode": "&amp;#x2699;"
+    },
+    {
+      "icono": "⚙︎",
+      "nombre": "Engranaje con eje diagonal",
+      "unicode": "&amp;#x2699;&#xFE0F;"
+    },
+    {
+      "icono": "⚙︎",
+      "nombre": "Engranaje con eje horizontal",
+      "unicode": "&amp;#x2699;&#xFE0F;"
+    },
+    {
+      "icono": "⚙",
+      "nombre": "Engranaje con eje vertical",
+      "unicode": "&amp;#x2699;"
+    },
+    {
+      "icono": "⚙️",
+      "nombre": "Engranaje dentado",
+      "unicode": "&amp;#x2699;"
+    },
+    {
+      "icono": "📎",
+      "nombre": "Engrapadora (clip)",
+      "unicode": "&amp;#x1F4CE;"
+    },
+    {
+      "icono": "ε",
+      "nombre": "Épsilon",
+      "unicode": "&amp;#x03B5;"
+    },
+    {
+      "icono": "🦔",
+      "nombre": "Erizo",
+      "unicode": "&amp;#x1F994;"
+    },
+    {
+      "icono": "🧹",
+      "nombre": "Escoba",
+      "unicode": "&amp;#x1F9F9;"
+    },
+    {
+      "icono": "🪑",
+      "nombre": "Escritorio (silla)",
+      "unicode": "&amp;#x1FA91;"
+    },
+    {
+      "icono": "✒️",
+      "nombre": "Escritura",
+      "unicode": "&amp;#x2712;"
+    },
+    {
+      "icono": "✍️",
+      "nombre": "Escritura manuscrita",
+      "unicode": "&amp;#x270D;"
+    },
+    {
+      "icono": "📐",
+      "nombre": "Escuadra",
+      "unicode": "&amp;#x1F4D0;"
+    },
+    {
+      "icono": "🛡️",
+      "nombre": "Escudo de seguridad",
+      "unicode": "&amp;#x1F6E1;"
+    },
+    {
+      "icono": "⛷️",
+      "nombre": "Esquí",
+      "unicode": "&amp;#x26F7;"
+    },
+    {
+      "icono": "🗽",
+      "nombre": "Estatua de la Libertad",
+      "unicode": "&amp;#x1F5FD;"
+    },
+    {
+      "icono": "⭐",
+      "nombre": "Estrella",
+      "unicode": "&amp;#x2B50;"
+    },
+    {
+      "icono": "🌟",
+      "nombre": "Estrella brillante",
+      "unicode": "&amp;#x1F31F;"
+    },
+    {
+      "icono": "🏷️",
+      "nombre": "Etiqueta",
+      "unicode": "&amp;#x1F3F7;"
+    },
+    {
+      "icono": "🏷️",
+      "nombre": "Etiqueta pegatina",
+      "unicode": "&amp;#x1F3F7;"
+    },
+    {
+      "icono": "∃",
+      "nombre": "Existe",
+      "unicode": "&amp;#x2203;"
+    },
+    {
+      "icono": "📁",
+      "nombre": "Explorador de archivos",
+      "unicode": "&amp;#x1F4C1;"
+    },
+    {
+      "icono": "🌐",
+      "nombre": "Explorador de Internet",
+      "unicode": "&amp;#x1F310;"
+    },
+    {
+      "icono": "📄",
+      "nombre": "Exportar como PDF",
+      "unicode": "&amp;#x1F4C4;"
+    },
+    {
+      "icono": "!",
+      "nombre": "Factorial",
+      "unicode": "&amp;#x0021;"
+    },
+    {
+      "icono": "📠",
+      "nombre": "Fax",
+      "unicode": "&amp;#x1F4E0;"
+    },
+    {
+      "icono": "🔥",
+      "nombre": "Firewall",
+      "unicode": "&amp;#x1F525;"
+    },
+    {
+      "icono": "🦩",
+      "nombre": "Flamenco",
+      "unicode": "&amp;#x1F9A9;"
+    },
+    {
+      "icono": "↓",
+      "nombre": "Flecha abajo",
+      "unicode": "&amp;#x2193;"
+    },
+    {
+      "icono": "↓",
+      "nombre": "Flecha abajo",
+      "unicode": "&amp;#x2193;"
+    },
+    {
+      "icono": "↑",
+      "nombre": "Flecha arriba",
+      "unicode": "&amp;#x2191;"
+    },
+    {
+      "icono": "↑",
+      "nombre": "Flecha arriba",
+      "unicode": "&amp;#x2191;"
+    },
+    {
+      "icono": "🔁",
+      "nombre": "Flecha circular",
+      "unicode": "&amp;#x1F501;"
+    },
+    {
+      "icono": "↪",
+      "nombre": "Flecha curva derecha",
+      "unicode": "&amp;#x21AA;"
+    },
+    {
+      "icono": "↪",
+      "nombre": "Flecha curva derecha",
+      "unicode": "&amp;#x21AA;"
+    },
+    {
+      "icono": "↩",
+      "nombre": "Flecha curva izquierda",
+      "unicode": "&amp;#x21A9;"
+    },
+    {
+      "icono": "↩",
+      "nombre": "Flecha curva izquierda",
+      "unicode": "&amp;#x21A9;"
+    },
+    {
+      "icono": "→",
+      "nombre": "Flecha derecha",
+      "unicode": "&amp;#x2192;"
+    },
+    {
+      "icono": "→",
+      "nombre": "Flecha derecha",
+      "unicode": "&amp;#x2192;"
+    },
+    {
+      "icono": "→",
+      "nombre": "Flecha derecha",
+      "unicode": "&amp;#x2192;"
+    },
+    {
+      "icono": "➔",
+      "nombre": "Flecha derecha clásica",
+      "unicode": "&amp;#x2794;"
+    },
+    {
+      "icono": "➜",
+      "nombre": "Flecha derecha decorativa",
+      "unicode": "&amp;#x279C;"
+    },
+    {
+      "icono": "➝",
+      "nombre": "Flecha derecha decorativa 2",
+      "unicode": "&amp;#x279D;"
+    },
+    {
+      "icono": "➞",
+      "nombre": "Flecha derecha decorativa 3",
+      "unicode": "&amp;#x279E;"
+    },
+    {
+      "icono": "⇒",
+      "nombre": "Flecha derecha doble",
+      "unicode": "&amp;#x21D2;"
+    },
+    {
+      "icono": "➡",
+      "nombre": "Flecha derecha grande",
+      "unicode": "&amp;#x27A1;"
+    },
+    {
+      "icono": "➤",
+      "nombre": "Flecha derecha negra",
+      "unicode": "&amp;#x27A4;"
+    },
+    {
+      "icono": "→",
+      "nombre": "Flecha derecha simple",
+      "unicode": "&amp;#x2192;"
+    },
+    {
+      "icono": "►",
+      "nombre": "Flecha derecha sólida",
+      "unicode": "&amp;#x25BA;"
+    },
+    {
+      "icono": "▸",
+      "nombre": "Flecha derecha triangular",
+      "unicode": "&amp;#x25B8;"
+    },
+    {
+      "icono": "↘",
+      "nombre": "Flecha diagonal abajo",
+      "unicode": "&amp;#x2198;"
+    },
+    {
+      "icono": "↗",
+      "nombre": "Flecha diagonal arriba",
+      "unicode": "&amp;#x2197;"
+    },
+    {
+      "icono": "⇒",
+      "nombre": "Flecha doble derecha",
+      "unicode": "&amp;#x21D2;"
+    },
+    {
+      "icono": "⇒",
+      "nombre": "Flecha doble derecha",
+      "unicode": "&amp;#x21D2;"
+    },
+    {
+      "icono": "⇐",
+      "nombre": "Flecha doble izquierda",
+      "unicode": "&amp;#x21D0;"
+    },
+    {
+      "icono": "⇐",
+      "nombre": "Flecha doble izquierda",
+      "unicode": "&amp;#x21D0;"
+    },
+    {
+      "icono": "←",
+      "nombre": "Flecha izquierda",
+      "unicode": "&amp;#x2190;"
+    },
+    {
+      "icono": "←",
+      "nombre": "Flecha izquierda",
+      "unicode": "&amp;#x2190;"
+    },
+    {
+      "icono": "←",
+      "nombre": "Flecha izquierda",
+      "unicode": "&amp;#x2190;"
+    },
+    {
+      "icono": "➔",
+      "nombre": "Flecha izquierda clásica",
+      "unicode": "&amp;#x2794;"
+    },
+    {
+      "icono": "➜",
+      "nombre": "Flecha izquierda decorativa",
+      "unicode": "&amp;#x279C;"
+    },
+    {
+      "icono": "➝",
+      "nombre": "Flecha izquierda decorativa 2",
+      "unicode": "&amp;#x279D;"
+    },
+    {
+      "icono": "➞",
+      "nombre": "Flecha izquierda decorativa 3",
+      "unicode": "&amp;#x279E;"
+    },
+    {
+      "icono": "⇐",
+      "nombre": "Flecha izquierda doble",
+      "unicode": "&amp;#x21D0;"
+    },
+    {
+      "icono": "⬅",
+      "nombre": "Flecha izquierda grande",
+      "unicode": "&amp;#x2B05;"
+    },
+    {
+      "icono": "⬅",
+      "nombre": "Flecha izquierda negra",
+      "unicode": "&amp;#x2B05;"
+    },
+    {
+      "icono": "←",
+      "nombre": "Flecha izquierda simple",
+      "unicode": "&amp;#x2190;"
+    },
+    {
+      "icono": "◄",
+      "nombre": "Flecha izquierda sólida",
+      "unicode": "&amp;#x25C4;"
+    },
+    {
+      "icono": "◂",
+      "nombre": "Flecha izquierda triangular",
+      "unicode": "&amp;#x25C2;"
+    },
+    {
+      "icono": "🔀",
+      "nombre": "Flechas cruzadas",
+      "unicode": "&amp;#x1F500;"
+    },
+    {
+      "icono": "🍎",
+      "nombre": "Fruta",
+      "unicode": "&amp;#x1F34E;"
+    },
+    {
+      "icono": "ƒ",
+      "nombre": "Función",
+      "unicode": "&amp;#x0192;"
+    },
+    {
+      "icono": "⚽",
+      "nombre": "Fútbol",
+      "unicode": "&amp;#x26BD;"
+    },
+    {
+      "icono": "γ",
+      "nombre": "Gamma",
+      "unicode": "&amp;#x03B3;"
+    },
+    {
+      "icono": "🐱",
+      "nombre": "Gato",
+      "unicode": "&amp;#x1F431;"
+    },
+    {
+      "icono": "🐙",
+      "nombre": "GitHub (de Microsoft)",
+      "unicode": "&amp;#x1F419;"
+    },
+    {
+      "icono": "🎈",
+      "nombre": "Globo",
+      "unicode": "&amp;#x1F388;"
+    },
+    {
+      "icono": "🌍",
+      "nombre": "Globo terráqueo",
+      "unicode": "&amp;#x1F30D;"
+    },
+    {
+      "icono": "⇢",
+      "nombre": "Go",
+      "unicode": "&amp;#x21E2;"
+    },
+    {
+      "icono": "⇢",
+      "nombre": "Go",
+      "unicode": "&amp;#x21E2;"
+    },
+    {
+      "icono": "⛳",
+      "nombre": "Golf",
+      "unicode": "&amp;#x26F3;"
+    },
+    {
+      "icono": "🧽",
+      "nombre": "Goma de borrar",
+      "unicode": "&amp;#x1F9FD;"
+    },
+    {
+      "icono": "🦍",
+      "nombre": "Gorila",
+      "unicode": "&amp;#x1F98D;"
+    },
+    {
+      "icono": "💧",
+      "nombre": "Gota de agua",
+      "unicode": "&amp;#x1F4A7;"
+    },
+    {
+      "icono": "🏯",
+      "nombre": "Gran Muralla China",
+      "unicode": "&amp;#x1F3EF;"
+    },
+    {
+      "icono": "📥",
+      "nombre": "Guardar como...",
+      "unicode": "&amp;#x1F4E5;"
+    },
+    {
+      "icono": "💾",
+      "nombre": "Guardar documento",
+      "unicode": "&amp;#x1F4BE;"
+    },
+    {
+      "icono": "☁️",
+      "nombre": "Guardar en la nube",
+      "unicode": "&amp;#x2601;"
+    },
+    {
+      "icono": "—",
+      "nombre": "Guion largo",
+      "unicode": "&amp;#x2014;"
+    },
+    {
+      "icono": "—",
+      "nombre": "Guion largo",
+      "unicode": "&amp;#x2014;"
+    },
+    {
+      "icono": "-",
+      "nombre": "Guion medio",
+      "unicode": "&amp;#x002D;"
+    },
+    {
+      "icono": "–",
+      "nombre": "Guion medio",
+      "unicode": "&amp;#x2013;"
+    },
+    {
+      "icono": "🎸",
+      "nombre": "Guitarra",
+      "unicode": "&amp;#x1F3B8;"
+    },
+    {
+      "icono": "🎸",
+      "nombre": "Guitarra eléctrica",
+      "unicode": "&amp;#x1F3B8;"
+    },
+    {
+      "icono": "🕵️",
+      "nombre": "Hacker",
+      "unicode": "&amp;#x1F575;"
+    },
+    {
+      "icono": "🍔",
+      "nombre": "Hamburguesa",
+      "unicode": "&amp;#x1F354;"
+    },
+    {
+      "icono": "🐹",
+      "nombre": "Hámster",
+      "unicode": "&amp;#x1F439;"
+    },
+    {
+      "icono": "🍦",
+      "nombre": "Helado",
+      "unicode": "&amp;#x1F366;"
+    },
+    {
+      "icono": "⬡",
+      "nombre": "Heptágono",
+      "unicode": "&amp;#x2B21;"
+    },
+    {
+      "icono": "🛠️",
+      "nombre": "Herramientas",
+      "unicode": "&amp;#x1F6E0;"
+    },
+    {
+      "icono": "🛠️",
+      "nombre": "Herramientas de desarrollo",
+      "unicode": "&amp;#x1F6E0;"
+    },
+    {
+      "icono": "⬠",
+      "nombre": "Hexágono",
+      "unicode": "&amp;#x2B20;"
+    },
+    {
+      "icono": "🦛",
+      "nombre": "Hipopótamo",
+      "unicode": "&amp;#x1F99B;"
+    },
+    {
+      "icono": "🕒",
+      "nombre": "Historial",
+      "unicode": "&amp;#x1F552;"
+    },
+    {
+      "icono": "🗂️",
+      "nombre": "Historial Clínico",
+      "unicode": "&amp;#x1F5C2;"
+    },
+    {
+      "icono": "⏳",
+      "nombre": "Historial de versiones",
+      "unicode": "&amp;#x23F3;"
+    },
+    {
+      "icono": "🍃",
+      "nombre": "Hoja",
+      "unicode": "&amp;#x1F343;"
+    },
+    {
+      "icono": "📎",
+      "nombre": "Hoja con clip",
+      "unicode": "&amp;#x1F4CE;"
+    },
+    {
+      "icono": "📑",
+      "nombre": "Hoja doble",
+      "unicode": "&amp;#x1F4D1;"
+    },
+    {
+      "icono": "📄",
+      "nombre": "Hoja nueva",
+      "unicode": "&amp;#x1F4C4;"
+    },
+    {
+      "icono": "🍳",
+      "nombre": "Horno / Cocina",
+      "unicode": "&amp;#x1F373;"
+    },
+    {
+      "icono": "🏥",
+      "nombre": "Hospital",
+      "unicode": "&amp;#x1F3E5;"
+    },
+    {
+      "icono": "<>",
+      "nombre": "HTML",
+      "unicode": "&amp;#x003C;&amp;#x003E;"
+    },
+    {
+      "icono": "<>",
+      "nombre": "HTML",
+      "unicode": "&amp;#x003C;&amp;#x003E;"
+    },
+    {
+      "icono": "⟨⟩",
+      "nombre": "HTML5",
+      "unicode": "&amp;#x27E8;&amp;#x27E9;"
+    },
+    {
+      "icono": "☁️",
+      "nombre": "IA en la nube",
+      "unicode": "&amp;#x2601;"
+    },
+    {
+      "icono": "≣",
+      "nombre": "Icono de equivalencia extendida",
+      "unicode": "&amp;#x22A3;"
+    },
+    {
+      "icono": "≡",
+      "nombre": "Icono de menú desplegable",
+      "unicode": "&amp;#x2261;"
+    },
+    {
+      "icono": "☰",
+      "nombre": "Icono de menu desplegable 1",
+      "unicode": "&amp;#9776"
+    },
+    {
+      "icono": "≢",
+      "nombre": "Icono de menú desplegable negado",
+      "unicode": "&amp;#x2261;&amp;#x0338;"
+    },
+    {
+      "icono": "≢̸",
+      "nombre": "Icono de menú desplegable negado repetido",
+      "unicode": "&amp;#x2261;&amp;#x0338;&amp;#x0338;"
+    },
+    {
+      "icono": "☰",
+      "nombre": "Icono de menú hamburguesa",
+      "unicode": "&amp;#x2630;"
+    },
+    {
+      "icono": "≡",
+      "nombre": "Idéntico a",
+      "unicode": "&amp;#x2261;"
+    },
+    {
+      "icono": "=",
+      "nombre": "Igual",
+      "unicode": "&amp;#x003D;"
+    },
+    {
+      "icono": "=",
+      "nombre": "Igual",
+      "unicode": "&amp;#x003D;"
+    },
+    {
+      "icono": "⇒",
+      "nombre": "Implicación",
+      "unicode": "&amp;#x21D2;"
+    },
+    {
+      "icono": "🖨️",
+      "nombre": "Impresora",
+      "unicode": "&amp;#x1F5A8;"
+    },
+    {
+      "icono": "🖨️",
+      "nombre": "Imprimir documento",
+      "unicode": "&amp;#x1F5A8;"
+    },
+    {
+      "icono": "📑",
+      "nombre": "Índice",
+      "unicode": "&amp;#x1F4D1;"
+    },
+    {
+      "icono": "∞",
+      "nombre": "Infinito",
+      "unicode": "&amp;#x221E;"
+    },
+    {
+      "icono": "∞",
+      "nombre": "Infinito",
+      "unicode": "&amp;#x221E;"
+    },
+    {
+      "icono": "∞",
+      "nombre": "Infinito",
+      "unicode": "&amp;#x221E;"
+    },
+    {
+      "icono": "🔽",
+      "nombre": "Insertar",
+      "unicode": "&amp;#x1F53D;"
+    },
+    {
+      "icono": "➕",
+      "nombre": "Insertar ecuación",
+      "unicode": "&amp;#x2795;"
+    },
+    {
+      "icono": "📑",
+      "nombre": "Insertar encabezado",
+      "unicode": "&amp;#x1F4D1;"
+    },
+    {
+      "icono": "🔗",
+      "nombre": "Insertar enlace",
+      "unicode": "&amp;#x1F517;"
+    },
+    {
+      "icono": "📈",
+      "nombre": "Insertar gráfico",
+      "unicode": "&amp;#x1F4C8;"
+    },
+    {
+      "icono": "🔗",
+      "nombre": "Insertar hipervínculo",
+      "unicode": "&amp;#x1F517;"
+    },
+    {
+      "icono": "🖼️",
+      "nombre": "Insertar imagen",
+      "unicode": "&amp;#x1F5BC;"
+    },
+    {
+      "icono": "📖",
+      "nombre": "Insertar índice",
+      "unicode": "&amp;#x1F4D6;"
+    },
+    {
+      "icono": "📝",
+      "nombre": "Insertar nota al pie",
+      "unicode": "&amp;#x1F4DD;"
+    },
+    {
+      "icono": "🔢",
+      "nombre": "Insertar numeración",
+      "unicode": "&amp;#x1F522;"
+    },
+    {
+      "icono": "📜",
+      "nombre": "Insertar pie de página",
+      "unicode": "&amp;#x1F4DC;"
+    },
+    {
+      "icono": "🔣",
+      "nombre": "Insertar símbolo",
+      "unicode": "&amp;#x1F523;"
+    },
+    {
+      "icono": "📊",
+      "nombre": "Insertar tabla",
+      "unicode": "&amp;#x1F4CA;"
+    },
+    {
+      "icono": "📌",
+      "nombre": "Insertar viñetas",
+      "unicode": "&amp;#x1F4CC;"
+    },
+    {
+      "icono": "∫",
+      "nombre": "Integral",
+      "unicode": "&amp;#x222B;"
+    },
+    {
+      "icono": "∫",
+      "nombre": "Integral",
+      "unicode": "&amp;#x222B;"
+    },
+    {
+      "icono": "⇄",
+      "nombre": "Intercambiar",
+      "unicode": "&amp;#x21C4;"
+    },
+    {
+      "icono": "⏻",
+      "nombre": "Interruptor",
+      "unicode": "&amp;#x23FB;"
+    },
+    {
+      "icono": "∩",
+      "nombre": "Intersección",
+      "unicode": "&amp;#x2229;"
+    },
+    {
+      "icono": "🐗",
+      "nombre": "Jabalí",
+      "unicode": "&amp;#x1F417;"
+    },
+    {
+      "icono": "☕",
+      "nombre": "Java",
+      "unicode": "&amp;#x2615;"
+    },
+    {
+      "icono": "☕",
+      "nombre": "Java",
+      "unicode": "&amp;#x2615;"
+    },
+    {
+      "icono": "≡",
+      "nombre": "JavaScript",
+      "unicode": "&amp;#x2261;"
+    },
+    {
+      "icono": "∷",
+      "nombre": "JavaScript1",
+      "unicode": "&amp;#x2237;"
+    },
+    {
+      "icono": "🦒",
+      "nombre": "Jirafa",
+      "unicode": "&amp;#x1F992;"
+    },
+    {
+      "icono": "{}",
+      "nombre": "JSON",
+      "unicode": "&amp;#x007B;&amp;#x007D;"
+    },
+    {
+      "icono": "{}",
+      "nombre": "JSON",
+      "unicode": "&amp;#x007B;&amp;#x007D;"
+    },
+    {
+      "icono": "📜",
+      "nombre": "Justificar texto",
+      "unicode": "&amp;#x1F4DC;"
+    },
+    {
+      "icono": "🐨",
+      "nombre": "Koala",
+      "unicode": "&amp;#x1F428;"
+    },
+    {
+      "icono": "△",
+      "nombre": "Kotlin",
+      "unicode": "&amp;#x25B3;"
+    },
+    {
+      "icono": "△",
+      "nombre": "Kotlin",
+      "unicode": "&amp;#x25B3;"
+    },
+    {
+      "icono": "🏰",
+      "nombre": "La Alhambra",
+      "unicode": "&amp;#x1F3F0;"
+    },
+    {
+      "icono": "🦎",
+      "nombre": "Lagarto",
+      "unicode": "&amp;#x1F98E;"
+    },
+    {
+      "icono": "λ",
+      "nombre": "Lambda",
+      "unicode": "&amp;#x03BB;"
+    },
+    {
+      "icono": "🛋️",
+      "nombre": "Lámpara de mesa",
+      "unicode": "&amp;#x1F6CB;"
+    },
+    {
+      "icono": "✏️",
+      "nombre": "Lápiz",
+      "unicode": "&amp;#x270F;"
+    },
+    {
+      "icono": "💻",
+      "nombre": "Laptop",
+      "unicode": "&amp;#x1F4BB;"
+    },
+    {
+      "icono": "💻",
+      "nombre": "Laptop / Computadora",
+      "unicode": "&amp;#x1F4BB;"
+    },
+    {
+      "icono": "🧺",
+      "nombre": "Lavadora (ropa)",
+      "unicode": "&amp;#x1F9FA;"
+    },
+    {
+      "icono": "🟡",
+      "nombre": "LED Amarillo",
+      "unicode": "&amp;#x1F7E1;"
+    },
+    {
+      "icono": "🟠",
+      "nombre": "LED Ámbar",
+      "unicode": "&amp;#x1F7E0;"
+    },
+    {
+      "icono": "🟦",
+      "nombre": "LED Azul claro",
+      "unicode": "&amp;#x1F7E6;"
+    },
+    {
+      "icono": "🔵",
+      "nombre": "LED Azul profundo",
+      "unicode": "&amp;#x1F535;"
+    },
+    {
+      "icono": "⚪",
+      "nombre": "LED Blanco cálido",
+      "unicode": "&amp;#x26AA;"
+    },
+    {
+      "icono": "⚪❄️",
+      "nombre": "LED Blanco frío",
+      "unicode": "&amp;#x26AA;&amp;#x2744;&amp;#xFE0F;"
+    },
+    {
+      "icono": "🟢🔵",
+      "nombre": "LED Cian",
+      "unicode": "&amp;#x1F7E2;&amp;#x1F535;"
+    },
+    {
+      "icono": "⚫",
+      "nombre": "LED Infrarrojo",
+      "unicode": "&amp;#x26AB;"
+    },
+    {
+      "icono": "💗",
+      "nombre": "LED Magenta",
+      "unicode": "&amp;#x1F497;"
+    },
+    {
+      "icono": "🔴🟠🟡🟢🔵🟣⚪⚫",
+      "nombre": "LED Multicolor",
+      "unicode": "&amp;#x1F534;&amp;#x1F7E0;&amp;#x1F7E1;&amp;#x1F7E2;&amp;#x1F535;&amp;#x1F7E3;&amp;#x26AA;&amp;#x26AB;"
+    },
+    {
+      "icono": "🟠",
+      "nombre": "LED Naranja",
+      "unicode": "&amp;#x1F7E0;"
+    },
+    {
+      "icono": "🟥🟩🟦",
+      "nombre": "LED RGB",
+      "unicode": "&amp;#x1F7E5;&amp;#x1F7E9;&amp;#x1F7E6;"
+    },
+    {
+      "icono": "🔴",
+      "nombre": "LED Rojo",
+      "unicode": "&amp;#x1F534;"
+    },
+    {
+      "icono": "🔴⚫",
+      "nombre": "LED Rojo profundo",
+      "unicode": "&amp;#x1F534;&amp;#x26AB;"
+    },
+    {
+      "icono": "🩷",
+      "nombre": "LED Rosa",
+      "unicode": "&amp;#x1FA77;"
+    },
+    {
+      "icono": "🟣",
+      "nombre": "LED Ultravioleta",
+      "unicode": "&amp;#x1F7E3;"
+    },
+    {
+      "icono": "🟢",
+      "nombre": "LED Verde",
+      "unicode": "&amp;#x1F7E2;"
+    },
+    {
+      "icono": "🟣",
+      "nombre": "LED Violeta",
+      "unicode": "&amp;#x1F7E3;"
+    },
+    {
+      "icono": "🦁",
+      "nombre": "León",
+      "unicode": "&amp;#x1F981;"
+    },
+    {
+      "icono": "📓",
+      "nombre": "Libreta escolar",
+      "unicode": "&amp;#x1F4D3;"
+    },
+    {
+      "icono": "📖",
+      "nombre": "Libro abierto",
+      "unicode": "&amp;#x1F4D6;"
+    },
+    {
+      "icono": "📔",
+      "nombre": "Libro blanco",
+      "unicode": "&amp;#x1F4D4;"
+    },
+    {
+      "icono": "📙",
+      "nombre": "Libro decorado",
+      "unicode": "&amp;#x1F4D9;"
+    },
+    {
+      "icono": "📘",
+      "nombre": "Libro gris",
+      "unicode": "&amp;#x1F4D8;"
+    },
+    {
+      "icono": "📙",
+      "nombre": "Libro guía",
+      "unicode": "&amp;#x1F4D9;"
+    },
+    {
+      "icono": "📑",
+      "nombre": "Libro indexado",
+      "unicode": "&amp;#x1F4D1;"
+    },
+    {
+      "icono": "📚",
+      "nombre": "Libros apilados",
+      "unicode": "&amp;#x1F4DA;"
+    },
+    {
+      "icono": "␡",
+      "nombre": "Limpiar completo",
+      "unicode": "&amp;#x2421;"
+    },
+    {
+      "icono": "🔦",
+      "nombre": "Linterna",
+      "unicode": "&amp;#x1F526;"
+    },
+    {
+      "icono": "⋯",
+      "nombre": "Lista horizontal",
+      "unicode": "&amp;#x22EF;"
+    },
+    {
+      "icono": "⋮",
+      "nombre": "Lista jerárquica",
+      "unicode": "&amp;#x22EE;"
+    },
+    {
+      "icono": "≣",
+      "nombre": "Lista simple",
+      "unicode": "&amp;#x2263;"
+    },
+    {
+      "icono": "📋",
+      "nombre": "Listar",
+      "unicode": "&amp;#x1F4CB;"
+    },
+    {
+      "icono": "🔥",
+      "nombre": "Llama",
+      "unicode": "&amp;#x1F525;"
+    },
+    {
+      "icono": "🔑",
+      "nombre": "Llave",
+      "unicode": "&amp;#x1F511;"
+    },
+    {
+      "icono": "}",
+      "nombre": "Llave derecha",
+      "unicode": "&amp;#x007D;"
+    },
+    {
+      "icono": "}",
+      "nombre": "Llave derecha",
+      "unicode": "&amp;#x007D;"
+    },
+    {
+      "icono": "🔧",
+      "nombre": "Llave inglesa",
+      "unicode": "&amp;#x1F527;"
+    },
+    {
+      "icono": "{",
+      "nombre": "Llave izquierda",
+      "unicode": "&amp;#x007B;"
+    },
+    {
+      "icono": "{",
+      "nombre": "Llave izquierda",
+      "unicode": "&amp;#x007B;"
+    },
+    {
+      "icono": "🌧️",
+      "nombre": "Lluvia",
+      "unicode": "&amp;#x1F327;"
+    },
+    {
+      "icono": "🐺",
+      "nombre": "Lobo",
+      "unicode": "&amp;#x1F43A;"
+    },
+    {
+      "icono": "🤪",
+      "nombre": "Loco",
+      "unicode": "&amp;#x1F92A;"
+    },
+    {
+      "icono": "∧",
+      "nombre": "Lógica AND",
+      "unicode": "&amp;#x2227;"
+    },
+    {
+      "icono": "∨",
+      "nombre": "Lógica OR",
+      "unicode": "&amp;#x2228;"
+    },
+    {
+      "icono": "🪟",
+      "nombre": "Logotipo de Windows",
+      "unicode": "&amp;#x1FA9F;"
+    },
+    {
+      "icono": "🌒",
+      "nombre": "Luna creciente",
+      "unicode": "&amp;#x1F312;"
+    },
+    {
+      "icono": "🔍",
+      "nombre": "Lupa",
+      "unicode": "&amp;#x1F50D;"
+    },
+    {
+      "icono": "🔍",
+      "nombre": "Lupa de búsqueda",
+      "unicode": "&amp;#x1F50D;"
+    },
+    {
+      "icono": "⛰️",
+      "nombre": "Machu Picchu",
+      "unicode": "&amp;#x1F3D4;"
+    },
+    {
+      "icono": "💼",
+      "nombre": "Maletín",
+      "unicode": "&amp;#x1F4BC;"
+    },
+    {
+      "icono": "🎮",
+      "nombre": "Mando de videojuegos",
+      "unicode": "&amp;#x1F3AE;"
+    },
+    {
+      "icono": "📚",
+      "nombre": "Manual (serie de libros)",
+      "unicode": "&amp;#x1F4DA;"
+    },
+    {
+      "icono": "🍎",
+      "nombre": "Manzana roja",
+      "unicode": "&amp;#x1F34E;"
+    },
+    {
+      "icono": "🦝",
+      "nombre": "Mapache",
+      "unicode": "&amp;#x1F99D;"
+    },
+    {
+      "icono": "❎",
+      "nombre": "Marca de cruz roja",
+      "unicode": "&amp;#x274E;"
+    },
+    {
+      "icono": "✔️",
+      "nombre": "Marca de verificación",
+      "unicode": "&amp;#x2714;"
+    },
+    {
+      "icono": "✅",
+      "nombre": "Marca de verificación verde",
+      "unicode": "&amp;#x2705;"
+    },
+    {
+      "icono": "🔖",
+      "nombre": "Marcador",
+      "unicode": "&amp;#x1F516;"
+    },
+    {
+      "icono": "🟡",
+      "nombre": "Marcador amarillo",
+      "unicode": "&amp;#x1F7E1;"
+    },
+    {
+      "icono": "🖍️",
+      "nombre": "Marcador fluorescente",
+      "unicode": "&amp;#x1F58D;"
+    },
+    {
+      "icono": "🔴",
+      "nombre": "Marcador rojo",
+      "unicode": "&amp;#x1F534;"
+    },
+    {
+      "icono": "🟢",
+      "nombre": "Marcador verde",
+      "unicode": "&amp;#x1F7E2;"
+    },
+    {
+      "icono": "≡≡",
+      "nombre": "Markdown",
+      "unicode": "&amp;#x2261;&amp;#x2261;"
+    },
+    {
+      "icono": "≡≡",
+      "nombre": "Markdown",
+      "unicode": "&amp;#x2261;&amp;#x2261;"
+    },
+    {
+      "icono": "🔨",
+      "nombre": "Martillo",
+      "unicode": "&amp;#x1F528;"
+    },
+    {
+      "icono": "⚒️",
+      "nombre": "Martillo y herramienta",
+      "unicode": "&amp;#x2692;"
+    },
+    {
+      "icono": "🛠️",
+      "nombre": "Martillo y llave inglesa",
+      "unicode": "&amp;#x1F6E0;"
+    },
+    {
+      "icono": "➕",
+      "nombre": "Más",
+      "unicode": "&amp;#x2795;"
+    },
+    {
+      "icono": "⚗️",
+      "nombre": "Matraz químico",
+      "unicode": "&amp;#x2697;"
+    },
+    {
+      "icono": "≥",
+      "nombre": "Mayor o igual",
+      "unicode": "&amp;#x2265;"
+    },
+    {
+      "icono": "≥",
+      "nombre": "Mayor o igual",
+      "unicode": "&amp;#x2265;"
+    },
+    {
+      "icono": ">",
+      "nombre": "Mayor que",
+      "unicode": "&amp;#x003E;"
+    },
+    {
+      "icono": ">",
+      "nombre": "Mayor que",
+      "unicode": "&amp;#x003E;"
+    },
+    {
+      "icono": "🟠",
+      "nombre": "Media prioridad",
+      "unicode": "&amp;#x1F7E0;"
+    },
+    {
+      "icono": "💊",
+      "nombre": "Medicamentos",
+      "unicode": "&amp;#x1F48A;"
+    },
+    {
+      "icono": "🪼",
+      "nombre": "Medusa",
+      "unicode": "&amp;#x1FABC;"
+    },
+    {
+      "icono": "🖲️",
+      "nombre": "Memoria USB",
+      "unicode": "&amp;#x1F5B2;"
+    },
+    {
+      "icono": "≤",
+      "nombre": "Menor o igual",
+      "unicode": "&amp;#x2264;"
+    },
+    {
+      "icono": "≤",
+      "nombre": "Menor o igual",
+      "unicode": "&amp;#x2264;"
+    },
+    {
+      "icono": "<",
+      "nombre": "Menor que",
+      "unicode": "&amp;#x003C;"
+    },
+    {
+      "icono": "<",
+      "nombre": "Menor que",
+      "unicode": "&amp;#x003C;"
+    },
+    {
+      "icono": "💬",
+      "nombre": "Mensaje de texto",
+      "unicode": "&amp;#x1F4AC;"
+    },
+    {
+      "icono": "⋮",
+      "nombre": "Menú vertical",
+      "unicode": "&amp;#x22EE;"
+    },
+    {
+      "icono": "🧾",
+      "nombre": "Mesa con papeles",
+      "unicode": "&amp;#x1F5DE;"
+    },
+    {
+      "icono": "🚇",
+      "nombre": "Metro",
+      "unicode": "&amp;#x1F687;"
+    },
+    {
+      "icono": "🧬",
+      "nombre": "Microchip",
+      "unicode": "&amp;#x1F9EC;"
+    },
+    {
+      "icono": "🎤",
+      "nombre": "Micrófono",
+      "unicode": "&amp;#x1F3A4;"
+    },
+    {
+      "icono": "🔲",
+      "nombre": "Microprocesador",
+      "unicode": "&amp;#x1F532;"
+    },
+    {
+      "icono": "🔬",
+      "nombre": "Microscopio",
+      "unicode": "&amp;#x1F52C;"
+    },
+    {
+      "icono": "🗄️",
+      "nombre": "Microsoft Access",
+      "unicode": "&amp;#x1F5C4;"
+    },
+    {
+      "icono": "☁️",
+      "nombre": "Microsoft Azure",
+      "unicode": "&amp;#x2601;"
+    },
+    {
+      "icono": "🛡️",
+      "nombre": "Microsoft Defender",
+      "unicode": "&amp;#x1F6E1;"
+    },
+    {
+      "icono": "🌐",
+      "nombre": "Microsoft Edge",
+      "unicode": "&amp;#x1F310;"
+    },
+    {
+      "icono": "🌐",
+      "nombre": "Microsoft Edge Developer",
+      "unicode": "&amp;#x1F310;"
+    },
+    {
+      "icono": "📊",
+      "nombre": "Microsoft Excel",
+      "unicode": "&amp;#x1F4CA;"
+    },
+    {
+      "icono": "📔",
+      "nombre": "Microsoft OneNote",
+      "unicode": "&amp;#x1F4D4;"
+    },
+    {
+      "icono": "📧",
+      "nombre": "Microsoft Outlook",
+      "unicode": "&amp;#x1F4E7;"
+    },
+    {
+      "icono": "📅",
+      "nombre": "Microsoft Planner",
+      "unicode": "&amp;#x1F4C5;"
+    },
+    {
+      "icono": "📈",
+      "nombre": "Microsoft PowerPoint",
+      "unicode": "&amp;#x1F4C8;"
+    },
+    {
+      "icono": "📑",
+      "nombre": "Microsoft Publisher",
+      "unicode": "&amp;#x1F4D1;"
+    },
+    {
+      "icono": "🔗",
+      "nombre": "Microsoft SharePoint",
+      "unicode": "&amp;#x1F517;"
+    },
+    {
+      "icono": "🗄️",
+      "nombre": "Microsoft SQL Server",
+      "unicode": "&amp;#x1F5C4;"
+    },
+    {
+      "icono": "🛒",
+      "nombre": "Microsoft Store",
+      "unicode": "&amp;#x1F6D2;"
+    },
+    {
+      "icono": "💬",
+      "nombre": "Microsoft Teams",
+      "unicode": "&amp;#x1F4AC;"
+    },
+    {
+      "icono": "🗺️",
+      "nombre": "Microsoft Visio",
+      "unicode": "&amp;#x1F5FA;"
+    },
+    {
+      "icono": "📌",
+      "nombre": "Microsoft Whiteboard",
+      "unicode": "&amp;#x1F4CC;"
+    },
+    {
+      "icono": "📄",
+      "nombre": "Microsoft Word",
+      "unicode": "&amp;#x1F4C4;"
+    },
+    {
+      "icono": "🎒",
+      "nombre": "Mochila",
+      "unicode": "&amp;#x1F392;"
+    },
+    {
+      "icono": "📈",
+      "nombre": "Modelo predictivo",
+      "unicode": "&amp;#x1F4C8;"
+    },
+    {
+      "icono": "☀️",
+      "nombre": "Modo claro",
+      "unicode": "&amp;#x2600;"
+    },
+    {
+      "icono": "🔲",
+      "nombre": "Modo de pantalla completa",
+      "unicode": "&amp;#x1F532;"
+    },
+    {
+      "icono": "🎙️",
+      "nombre": "Modo dictado por voz",
+      "unicode": "&amp;#x1F399;"
+    },
+    {
+      "icono": "📖",
+      "nombre": "Modo lectura",
+      "unicode": "&amp;#x1F4D6;"
+    },
+    {
+      "icono": "🌙",
+      "nombre": "Modo oscuro",
+      "unicode": "&amp;#x1F319;"
+    },
+    {
+      "icono": "♟️",
+      "nombre": "Módulo de razonamiento lógico",
+      "unicode": "&amp;#x265F;&amp;#xFE0F;"
+    },
+    {
+      "icono": "📄",
+      "nombre": "Módulo de reconocimiento de texto (OCR)",
+      "unicode": "&amp;#x1F4C4;"
+    },
+    {
+      "icono": "👁️",
+      "nombre": "Módulo de visión artificial",
+      "unicode": "&amp;#x1F441;&amp;#xFE0F;"
+    },
+    {
+      "icono": "🖥️",
+      "nombre": "Monitor",
+      "unicode": "&amp;#x1F5A5;"
+    },
+    {
+      "icono": "🖥️",
+      "nombre": "Monitor de computadora",
+      "unicode": "&amp;#x1F5A5;"
+    },
+    {
+      "icono": "🏔️",
+      "nombre": "Montaña",
+      "unicode": "&amp;#x1F3D4;"
+    },
+    {
+      "icono": "🗻",
+      "nombre": "Monte Fuji",
+      "unicode": "&amp;#x1F5FB;"
+    },
+    {
+      "icono": "🏍️",
+      "nombre": "Moto",
+      "unicode": "&amp;#x1F6F5;"
+    },
+    {
+      "icono": "🖱️",
+      "nombre": "Mouse",
+      "unicode": "&amp;#x1F5B1;"
+    },
+    {
+      "icono": "⤵",
+      "nombre": "Mover abajo",
+      "unicode": "&amp;#x2935;"
+    },
+    {
+      "icono": "⤴",
+      "nombre": "Mover arriba",
+      "unicode": "&amp;#x2934;"
+    },
+    {
+      "icono": "×",
+      "nombre": "Multiplicación",
+      "unicode": "&amp;#x00D7;"
+    },
+    {
+      "icono": "🌍",
+      "nombre": "Mundo",
+      "unicode": "&amp;#x1F30D;"
+    },
+    {
+      "icono": "🦇",
+      "nombre": "Murciélago",
+      "unicode": "&amp;#x1F987;"
+    },
+    {
+      "icono": "∇",
+      "nombre": "Nabla (gradiente)",
+      "unicode": "&amp;#x2207;"
+    },
+    {
+      "icono": "🏊‍♂️",
+      "nombre": "Natación",
+      "unicode": "&amp;#x1F3CA;"
+    },
+    {
+      "icono": "¬",
+      "nombre": "Negación lógica",
+      "unicode": "&amp;#x00AC;"
+    },
+    {
+      "icono": "🅱",
+      "nombre": "Negrita",
+      "unicode": "&amp;#x1F171;"
+    },
+    {
+      "icono": "≠",
+      "nombre": "No igual",
+      "unicode": "&amp;#x2260;"
+    },
+    {
+      "icono": "∉",
+      "nombre": "No pertenece",
+      "unicode": "&amp;#x2209;"
+    },
+    {
+      "icono": "⬢",
+      "nombre": "Node.js",
+      "unicode": "&amp;#x2B22;"
+    },
+    {
+      "icono": "📝",
+      "nombre": "Nota",
+      "unicode": "&amp;#x1F4DD;"
+    },
+    {
+      "icono": "📝",
+      "nombre": "Nota escrita",
+      "unicode": "&amp;#x1F4DD;"
+    },
+    {
+      "icono": "🎵",
+      "nombre": "Nota musical",
+      "unicode": "&amp;#x1F3B5;"
+    },
+    {
+      "icono": "📝",
+      "nombre": "Nota personal",
+      "unicode": "&amp;#x1F4DD;"
+    },
+    {
+      "icono": "🗒️",
+      "nombre": "Notas adhesivas",
+      "unicode": "&amp;#x1F5D2;"
+    },
+    {
+      "icono": "📄",
+      "nombre": "Notas rápidas",
+      "unicode": "&amp;#x1F4C4;"
+    },
+    {
+      "icono": "☁️",
+      "nombre": "Nube",
+      "unicode": "&amp;#x2601;"
+    },
+    {
+      "icono": "☁️",
+      "nombre": "Nube de almacenamiento",
+      "unicode": "&amp;#x2601;"
+    },
+    {
+      "icono": "☁️",
+      "nombre": "Nube de OneDrive",
+      "unicode": "&amp;#x2601;"
+    },
+    {
+      "icono": "🆙",
+      "nombre": "Nuevo",
+      "unicode": "&amp;#x1F199;"
+    },
+    {
+      "icono": "📄",
+      "nombre": "Nuevo documento",
+      "unicode": "&amp;#x1F4C4;"
+    },
+    {
+      "icono": "📁",
+      "nombre": "Nuevo proyecto",
+      "unicode": "&amp;#x1F4C1;"
+    },
+    {
+      "icono": "#",
+      "nombre": "Numeral",
+      "unicode": "&amp;#x0023;"
+    },
+    {
+      "icono": "🦦",
+      "nombre": "Nutria",
+      "unicode": "&amp;#x1F9A6;"
+    },
+    {
+      "icono": "⬢",
+      "nombre": "Octágono",
+      "unicode": "&amp;#x2B22;"
+    },
+    {
+      "icono": "🌊",
+      "nombre": "Ola",
+      "unicode": "&amp;#x1F30A;"
+    },
+    {
+      "icono": "Ω",
+      "nombre": "Omega",
+      "unicode": "&amp;#x03A9;"
+    },
+    {
+      "icono": "💭",
+      "nombre": "Ondas cerebrales",
+      "unicode": "&amp;#x1F4AD;"
+    },
+    {
+      "icono": "🦧",
+      "nombre": "Orangután",
+      "unicode": "&amp;#x1F9A7;"
+    },
+    {
+      "icono": "A⟶Z",
+      "nombre": "Orden A a Z con flecha derecha",
+      "unicode": "&amp;#x0041;&amp;#x27F6;&amp;#x005A;"
+    },
+    {
+      "icono": "AZ",
+      "nombre": "Orden A a Z simple",
+      "unicode": "&amp;#x0041;&amp;#x005A;"
+    },
+    {
+      "icono": "A↧Z",
+      "nombre": "Orden A a Z vertical",
+      "unicode": "&amp;#x0041;&amp;#x21A7;&amp;#x005A;"
+    },
+    {
+      "icono": "A↑Z",
+      "nombre": "Orden alfabético ascendente",
+      "unicode": "&amp;#x0041;&amp;#x2191;&amp;#x005A;"
+    },
+    {
+      "icono": "AZ↑",
+      "nombre": "Orden alfabético ascendente",
+      "unicode": "U+0041 U+005A U+2191"
+    },
+    {
+      "icono": "Z↓A",
+      "nombre": "Orden alfabético descendente",
+      "unicode": "&amp;#x005A;&amp;#x2193;&amp;#x0041;"
+    },
+    {
+      "icono": "ZA↓",
+      "nombre": "Orden alfabético descendente",
+      "unicode": "U+005A U+0041 U+2193"
+    },
+    {
+      "icono": "↕",
+      "nombre": "Orden arriba abajo",
+      "unicode": "&amp;#x2195;"
+    },
+    {
+      "icono": "↑",
+      "nombre": "Orden ascendente",
+      "unicode": "&amp;#x2191;"
+    },
+    {
+      "icono": "↓",
+      "nombre": "Orden descendente",
+      "unicode": "&amp;#x2193;"
+    },
+    {
+      "icono": "Z⟶A",
+      "nombre": "Orden Z a A con flecha derecha",
+      "unicode": "&amp;#x005A;&amp;#x27F6;&amp;#x0041;"
+    },
+    {
+      "icono": "ZA",
+      "nombre": "Orden Z a A simple",
+      "unicode": "&amp;#x005A;&amp;#x0041;"
+    },
+    {
+      "icono": "Z↥A",
+      "nombre": "Orden Z a A vertical",
+      "unicode": "&amp;#x005A;&amp;#x21A5;&amp;#x0041;"
+    },
+    {
+      "icono": "🖥️",
+      "nombre": "Ordenador de escritorio",
+      "unicode": "&amp;#x1F5A5;"
+    },
+    {
+      "icono": "💻",
+      "nombre": "Ordenador portátil",
+      "unicode": "&amp;#x1F4BB;"
+    },
+    {
+      "icono": "A→Z",
+      "nombre": "Ordenar A a Z",
+      "unicode": "&amp;#x0041;&amp;#x2192;&amp;#x005A;"
+    },
+    {
+      "icono": "A→Z",
+      "nombre": "Ordenar A a Z compacto",
+      "unicode": "U+0041 U+2192 U+005A"
+    },
+    {
+      "icono": "A>Z",
+      "nombre": "Ordenar A a Z flecha corta",
+      "unicode": "U+0041 U+003E U+005A"
+    },
+    {
+      "icono": "AZ",
+      "nombre": "Ordenar A a Z simple",
+      "unicode": "U+0041 U+005A"
+    },
+    {
+      "icono": "A↑",
+      "nombre": "Ordenar A a Z vertical",
+      "unicode": "U+0041 U+2191"
+    },
+    {
+      "icono": "Z→A",
+      "nombre": "Ordenar Z a A",
+      "unicode": "&amp;#x005A;&amp;#x2192;&amp;#x0041;"
+    },
+    {
+      "icono": "Z→A",
+      "nombre": "Ordenar Z a A compacto",
+      "unicode": "U+005A U+2192 U+0041"
+    },
+    {
+      "icono": "Z<A",
+      "nombre": "Ordenar Z a A flecha corta",
+      "unicode": "U+005A U+003C U+0041"
+    },
+    {
+      "icono": "ZA",
+      "nombre": "Ordenar Z a A simple",
+      "unicode": "U+005A U+0041"
+    },
+    {
+      "icono": "Z↓",
+      "nombre": "Ordenar Z a A vertical",
+      "unicode": "U+005A U+2193"
+    },
+    {
+      "icono": "🐻",
+      "nombre": "Oso",
+      "unicode": "&amp;#x1F43B;"
+    },
+    {
+      "icono": "🐑",
+      "nombre": "Oveja",
+      "unicode": "&amp;#x1F411;"
+    },
+    {
+      "icono": "🧑‍⚕️",
+      "nombre": "Paciente",
+      "unicode": "&amp;#x1F9D1;&zwj;&amp;#x2695;&amp;#xFE0F;"
+    },
+    {
+      "icono": "📃",
+      "nombre": "Página doblada",
+      "unicode": "&amp;#x1F4C3;"
+    },
+    {
+      "icono": "🐦",
+      "nombre": "Pájaro",
+      "unicode": "&amp;#x1F426;"
+    },
+    {
+      "icono": "🎨",
+      "nombre": "Paleta de pintura",
+      "unicode": "&amp;#x1F3A8;"
+    },
+    {
+      "icono": "🐼",
+      "nombre": "Panda",
+      "unicode": "&amp;#x1F43C;"
+    },
+    {
+      "icono": "📺",
+      "nombre": "Pantalla",
+      "unicode": "&amp;#x1F4FA;"
+    },
+    {
+      "icono": "🖥️",
+      "nombre": "Pantalla / Monitor",
+      "unicode": "&amp;#x1F5A5;"
+    },
+    {
+      "icono": "💀",
+      "nombre": "Pantalla azul de la muerte",
+      "unicode": "&amp;#x1F480;"
+    },
+    {
+      "icono": "🖥️",
+      "nombre": "Pantalla con código",
+      "unicode": "&amp;#x1F5A5;"
+    },
+    {
+      "icono": "📺",
+      "nombre": "Pantalla de televisión",
+      "unicode": "&amp;#x1F4FA;"
+    },
+    {
+      "icono": "🖥️",
+      "nombre": "Pantalla táctil",
+      "unicode": "&amp;#x1F5A5;"
+    },
+    {
+      "icono": "🗑️",
+      "nombre": "Papelera",
+      "unicode": "&amp;#x1F5D1;"
+    },
+    {
+      "icono": "🗑️",
+      "nombre": "Papelera de reciclaje",
+      "unicode": "&amp;#x1F5D1;"
+    },
+    {
+      "icono": "∀",
+      "nombre": "Para todo",
+      "unicode": "&amp;#x2200;"
+    },
+    {
+      "icono": "☂",
+      "nombre": "Paraguas",
+      "unicode": "&amp;#x2602;"
+    },
+    {
+      "icono": "∥",
+      "nombre": "Paralelo",
+      "unicode": "&amp;#x2225;"
+    },
+    {
+      "icono": ")",
+      "nombre": "Paréntesis derecho",
+      "unicode": "&amp;#x0029;"
+    },
+    {
+      "icono": "(",
+      "nombre": "Paréntesis izquierdo",
+      "unicode": "&amp;#x0028;"
+    },
+    {
+      "icono": "🍰",
+      "nombre": "Pastel",
+      "unicode": "&amp;#x1F370;"
+    },
+    {
+      "icono": "🛴",
+      "nombre": "Patinete",
+      "unicode": "&amp;#x1F6F4;"
+    },
+    {
+      "icono": "🦆",
+      "nombre": "Pato",
+      "unicode": "&amp;#x1F986;"
+    },
+    {
+      "icono": "🦚",
+      "nombre": "Pavo real",
+      "unicode": "&amp;#x1F99A;"
+    },
+    {
+      "icono": "🐟",
+      "nombre": "Pececito",
+      "unicode": "&amp;#x1F41F;"
+    },
+    {
+      "icono": "📎",
+      "nombre": "Pegado especial",
+      "unicode": "&amp;#x1F4CE;"
+    },
+    {
+      "icono": "📌",
+      "nombre": "Pegar",
+      "unicode": "&amp;#x1F4CC;"
+    },
+    {
+      "icono": "⚾",
+      "nombre": "Pelota de béisbol",
+      "unicode": "&amp;#x26BE;"
+    },
+    {
+      "icono": "⬟",
+      "nombre": "Pentágono",
+      "unicode": "&amp;#x2B1F;"
+    },
+    {
+      "icono": "🦥",
+      "nombre": "Perezoso",
+      "unicode": "&amp;#x1F9A5;"
+    },
+    {
+      "icono": "📜",
+      "nombre": "Pergamino",
+      "unicode": "&amp;#x1F4DC;"
+    },
+    {
+      "icono": "⋄",
+      "nombre": "Perl",
+      "unicode": "&amp;#x22C4;"
+    },
+    {
+      "icono": "⊥",
+      "nombre": "Perpendicular",
+      "unicode": "&amp;#x22A5;"
+    },
+    {
+      "icono": "🐶",
+      "nombre": "Perro",
+      "unicode": "&amp;#x1F436;"
+    },
+    {
+      "icono": "∈",
+      "nombre": "Pertenece",
+      "unicode": "&amp;#x2208;"
+    },
+    {
+      "icono": "∈",
+      "nombre": "Pertenencia (elemento de)",
+      "unicode": "&amp;#x2208;"
+    },
+    {
+      "icono": "🐟",
+      "nombre": "Pez",
+      "unicode": "&amp;#x1F41F;"
+    },
+    {
+      "icono": "$",
+      "nombre": "PHP",
+      "unicode": "&amp;#x0024;"
+    },
+    {
+      "icono": "$",
+      "nombre": "PHP",
+      "unicode": "&amp;#x0024;"
+    },
+    {
+      "icono": "π",
+      "nombre": "Pi",
+      "unicode": "&amp;#x03C0;"
+    },
+    {
+      "icono": "🎹",
+      "nombre": "Piano",
+      "unicode": "&amp;#x1F3B9;"
+    },
+    {
+      "icono": "♠",
+      "nombre": "Pica",
+      "unicode": "&amp;#x2660;"
+    },
+    {
+      "icono": "📚📚",
+      "nombre": "Pila de libros",
+      "unicode": "&amp;#x1F4DA;&amp;#x1F4DA;"
+    },
+    {
+      "icono": "📰📰",
+      "nombre": "Pila de periódicos",
+      "unicode": "&amp;#x1F4F0;&amp;#x1F4F0;"
+    },
+    {
+      "icono": "📍",
+      "nombre": "Pin de ubicación",
+      "unicode": "&amp;#x1F4CD;"
+    },
+    {
+      "icono": "🏜️",
+      "nombre": "Pirámides de Egipto",
+      "unicode": "&amp;#x1F3DC;"
+    },
+    {
+      "icono": "⏮",
+      "nombre": "Pista anterior",
+      "unicode": "&amp;#x23EE;"
+    },
+    {
+      "icono": "🔫",
+      "nombre": "Pistola",
+      "unicode": "&amp;#x1F52B;"
+    },
+    {
+      "icono": "🍕",
+      "nombre": "Pizza",
+      "unicode": "&amp;#x1F355;"
+    },
+    {
+      "icono": "🪭",
+      "nombre": "Plancha",
+      "unicode": "&amp;#x1FAAF;"
+    },
+    {
+      "icono": "📆",
+      "nombre": "Planificador",
+      "unicode": "&amp;#x1F4C6;"
+    },
+    {
+      "icono": "☁️",
+      "nombre": "Plataforma de aprendizaje automático",
+      "unicode": "&amp;#x2601;&amp;#xFE0F;"
+    },
+    {
+      "icono": "🍌",
+      "nombre": "Plátano",
+      "unicode": "&amp;#x1F34C;"
+    },
+    {
+      "icono": "🏖️",
+      "nombre": "Playa",
+      "unicode": "&amp;#x1F3D6;"
+    },
+    {
+      "icono": "🖋️",
+      "nombre": "Pluma",
+      "unicode": "&amp;#x1F58B;"
+    },
+    {
+      "icono": "🪶",
+      "nombre": "Pluma antigua",
+      "unicode": "&amp;#x1FAB6;"
+    },
+    {
+      "icono": "‰",
+      "nombre": "Por mil",
+      "unicode": "&amp;#x2030;"
+    },
+    {
+      "icono": "%",
+      "nombre": "Porcentaje",
+      "unicode": "&amp;#x0025;"
+    },
+    {
+      "icono": "🖊️",
+      "nombre": "Porta bolígrafos",
+      "unicode": "&amp;#x1F58A;"
+    },
+    {
+      "icono": "💼",
+      "nombre": "Portafolio ejecutivo",
+      "unicode": "&amp;#x1F4BC;"
+    },
+    {
+      "icono": "✏️",
+      "nombre": "Portaminas",
+      "unicode": "&amp;#x270F;"
+    },
+    {
+      "icono": "📋",
+      "nombre": "Portapapeles",
+      "unicode": "&amp;#x1F4CB;"
+    },
+    {
+      "icono": "⚛️",
+      "nombre": "Procesador cuántico",
+      "unicode": "&amp;#x269B;&amp;#xFE0F;"
+    },
+    {
+      "icono": "🗣️",
+      "nombre": "Procesador de voz",
+      "unicode": "&amp;#x1F5E3;&amp;#xFE0F;"
+    },
+    {
+      "icono": "📊",
+      "nombre": "Procesamiento de datos",
+      "unicode": "&amp;#x1F4CA;"
+    },
+    {
+      "icono": "∏",
+      "nombre": "Producto",
+      "unicode": "&amp;#x220F;"
+    },
+    {
+      "icono": "∏",
+      "nombre": "Producto",
+      "unicode": "&amp;#x220F;"
+    },
+    {
+      "icono": "∏",
+      "nombre": "Producto (productoria)",
+      "unicode": "&amp;#x220F;"
+    },
+    {
+      "icono": "👨‍💻",
+      "nombre": "Programador",
+      "unicode": "&amp;#x1F468;&amp;#x200D;&amp;#x1F4BB;"
+    },
+    {
+      "icono": "∝",
+      "nombre": "Proporcional a",
+      "unicode": "&amp;#x221D;"
+    },
+    {
+      "icono": "📜",
+      "nombre": "Protección de datos",
+      "unicode": "&amp;#x1F4DC;"
+    },
+    {
+      "icono": "🔒",
+      "nombre": "Protección de documento",
+      "unicode": "&amp;#x1F512;"
+    },
+    {
+      "icono": "📽️",
+      "nombre": "Proyector",
+      "unicode": "&amp;#x1F4FD;"
+    },
+    {
+      "icono": "🏥",
+      "nombre": "Psiquiátrico",
+      "unicode": "&amp;#x1F3E5;"
+    },
+    {
+      "icono": "🐙",
+      "nombre": "Pulpo",
+      "unicode": "&amp;#x1F419;"
+    },
+    {
+      "icono": "·",
+      "nombre": "Punto medio",
+      "unicode": "&amp;#x00B7;"
+    },
+    {
+      "icono": ";",
+      "nombre": "Punto y coma",
+      "unicode": "&amp;#x003B;"
+    },
+    {
+      "icono": "∫",
+      "nombre": "Python",
+      "unicode": "&amp;#x222B;"
+    },
+    {
+      "icono": "∫",
+      "nombre": "Python",
+      "unicode": "&amp;#x222B;"
+    },
+    {
+      "icono": "📻",
+      "nombre": "Radio",
+      "unicode": "&amp;#x1F4FB;"
+    },
+    {
+      "icono": "⏰",
+      "nombre": "Radio despertador",
+      "unicode": "&amp;#x23F0;"
+    },
+    {
+      "icono": "√",
+      "nombre": "Raíz cuadrada",
+      "unicode": "&amp;#x221A;"
+    },
+    {
+      "icono": "√",
+      "nombre": "Raíz cuadrada",
+      "unicode": "&amp;#x221A;"
+    },
+    {
+      "icono": "∜",
+      "nombre": "Raíz cuarta",
+      "unicode": "&amp;#x221C;"
+    },
+    {
+      "icono": "∛",
+      "nombre": "Raíz cúbica",
+      "unicode": "&amp;#x221B;"
+    },
+    {
+      "icono": "🐭",
+      "nombre": "Ratón",
+      "unicode": "&amp;#x1F42D;"
+    },
+    {
+      "icono": "🖱️",
+      "nombre": "Ratón de ordenador",
+      "unicode": "&amp;#x1F5B1;"
+    },
+    {
+      "icono": "🖱️",
+      "nombre": "Ratonera",
+      "unicode": "&amp;#x1F5B1;"
+    },
+    {
+      "icono": "⚡",
+      "nombre": "Rayo / Electricidad",
+      "unicode": "&amp;#x26A1;"
+    },
+    {
+      "icono": "↻",
+      "nombre": "Recargar",
+      "unicode": "&amp;#x21BB;"
+    },
+    {
+      "icono": "🚫",
+      "nombre": "Rechazar cambios",
+      "unicode": "&amp;#x1F6AB;"
+    },
+    {
+      "icono": "♻",
+      "nombre": "Reciclaje",
+      "unicode": "&amp;#x267B;"
+    },
+    {
+      "icono": "♻️",
+      "nombre": "Reciclaje de papel",
+      "unicode": "&amp;#x267B;"
+    },
+    {
+      "icono": "✋",
+      "nombre": "Reconocimiento de gestos",
+      "unicode": "&amp;#x270B;"
+    },
+    {
+      "icono": "🔍",
+      "nombre": "Reconocimiento de objetos",
+      "unicode": "&amp;#x1F50D;"
+    },
+    {
+      "icono": "🧐",
+      "nombre": "Reconocimiento facial",
+      "unicode": "&amp;#x1F9D0;"
+    },
+    {
+      "icono": "🌐",
+      "nombre": "Red de datos",
+      "unicode": "&amp;#x1F310;"
+    },
+    {
+      "icono": "🕸️",
+      "nombre": "Red neuronal",
+      "unicode": "&amp;#x1F578;"
+    },
+    {
+      "icono": "🧬",
+      "nombre": "Red neuronal profunda (Deep Learning)",
+      "unicode": "&amp;#x1F9EC;"
+    },
+    {
+      "icono": "🔄",
+      "nombre": "Reemplazar texto",
+      "unicode": "&amp;#x1F504;"
+    },
+    {
+      "icono": "🧊",
+      "nombre": "Refrigerador (Frío)",
+      "unicode": "&amp;#x1F9CA;"
+    },
+    {
+      "icono": "📝",
+      "nombre": "Registrar",
+      "unicode": "&amp;#x1F4DD;"
+    },
+    {
+      "icono": "📏",
+      "nombre": "Regla",
+      "unicode": "&amp;#x1F4CF;"
+    },
+    {
+      "icono": "📏",
+      "nombre": "Regla recta",
+      "unicode": "&amp;#x1F4CF;"
+    },
+    {
+      "icono": "📐",
+      "nombre": "Regla triangular",
+      "unicode": "&amp;#x1F4D0;"
+    },
+    {
+      "icono": "↪️",
+      "nombre": "Rehacer",
+      "unicode": "&amp;#x21AA;"
+    },
+    {
+      "icono": "⌛",
+      "nombre": "Reloj de arena",
+      "unicode": "&amp;#x231B;"
+    },
+    {
+      "icono": "🕰️",
+      "nombre": "Reloj de pared",
+      "unicode": "&amp;#x1F570;"
+    },
+    {
+      "icono": "⏰",
+      "nombre": "Reloj despertador",
+      "unicode": "&amp;#x23F0;"
+    },
+    {
+      "icono": "⟳",
+      "nombre": "Repetir",
+      "unicode": "&amp;#x27F3;"
+    },
+    {
+      "icono": "⎇",
+      "nombre": "Repositorio",
+      "unicode": "&amp;#x2387;"
+    },
+    {
+      "icono": "📦",
+      "nombre": "Repositorio de código",
+      "unicode": "&amp;#x1F4E6;"
+    },
+    {
+      "icono": "🖍️",
+      "nombre": "Resaltar texto",
+      "unicode": "&amp;#x1F58D;"
+    },
+    {
+      "icono": "↺",
+      "nombre": "Reset",
+      "unicode": "&amp;#x21BA;"
+    },
+    {
+      "icono": "−",
+      "nombre": "Resta",
+      "unicode": "&amp;#x2212;"
+    },
+    {
+      "icono": "↪",
+      "nombre": "Retorno hacia la derecha",
+      "unicode": "&amp;#x21AA;"
+    },
+    {
+      "icono": "↩",
+      "nombre": "Retorno hacia la izquierda",
+      "unicode": "&amp;#x21A9;"
+    },
+    {
+      "icono": "◀",
+      "nombre": "Retroceder / Play inverso",
+      "unicode": "&amp;#x25C0;"
+    },
+    {
+      "icono": "⏪",
+      "nombre": "Retroceso rápido",
+      "unicode": "&amp;#x23EA;"
+    },
+    {
+      "icono": "⟲",
+      "nombre": "Reusar",
+      "unicode": "&amp;#x27F2;"
+    },
+    {
+      "icono": "📝",
+      "nombre": "Revisión de notas",
+      "unicode": "&amp;#x1F4DD;"
+    },
+    {
+      "icono": "📖",
+      "nombre": "Revisión gramatical",
+      "unicode": "&amp;#x1F4D6;"
+    },
+    {
+      "icono": "✔️",
+      "nombre": "Revisión ortográfica",
+      "unicode": "&amp;#x2714;"
+    },
+    {
+      "icono": "🦏",
+      "nombre": "Rinoceronte",
+      "unicode": "&amp;#x1F98F;"
+    },
+    {
+      "icono": "🌊",
+      "nombre": "Río",
+      "unicode": "&amp;#x1F30A;"
+    },
+    {
+      "icono": "🤣",
+      "nombre": "Risa",
+      "unicode": "&amp;#x1F923;"
+    },
+    {
+      "icono": "🤖",
+      "nombre": "Robot",
+      "unicode": "&amp;#x1F916;"
+    },
+    {
+      "icono": "◆",
+      "nombre": "Rombo",
+      "unicode": "&amp;#x25C6;"
+    },
+    {
+      "icono": "◊",
+      "nombre": "Rombo",
+      "unicode": "&amp;#x25CA;"
+    },
+    {
+      "icono": "◇",
+      "nombre": "Rombo vacío",
+      "unicode": "&amp;#x25C7;"
+    },
+    {
+      "icono": "🌹",
+      "nombre": "Rosa",
+      "unicode": "&amp;#x1F339;"
+    },
+    {
+      "icono": "🖊️",
+      "nombre": "Rotulador",
+      "unicode": "&amp;#x1F58A;"
+    },
+    {
+      "icono": "📶",
+      "nombre": "Router",
+      "unicode": "&amp;#x1F4F6;"
+    },
+    {
+      "icono": "◆",
+      "nombre": "Ruby",
+      "unicode": "&amp;#x25C6;"
+    },
+    {
+      "icono": "◆",
+      "nombre": "Ruby",
+      "unicode": "&amp;#x25C6;"
+    },
+    {
+      "icono": "⚙",
+      "nombre": "Rust",
+      "unicode": "&amp;#x2699;"
+    },
+    {
+      "icono": "⚙",
+      "nombre": "Rust",
+      "unicode": "&amp;#x2699;"
+    },
+    {
+      "icono": "🧠",
+      "nombre": "Salud Mental",
+      "unicode": "&amp;#x1F9E0;"
+    },
+    {
+      "icono": "🛰️",
+      "nombre": "Satélite",
+      "unicode": "&amp;#x1F6F0;"
+    },
+    {
+      "icono": "🎷",
+      "nombre": "Saxo",
+      "unicode": "&amp;#x1F3B7;"
+    },
+    {
+      "icono": "⛨",
+      "nombre": "Seguridad",
+      "unicode": "&amp;#x26E8;"
+    },
+    {
+      "icono": "📝",
+      "nombre": "Seleccionar todo",
+      "unicode": "&amp;#x1F4DD;"
+    },
+    {
+      "icono": "🛑",
+      "nombre": "Señal de alto",
+      "unicode": "&amp;#x1F6D1;"
+    },
+    {
+      "icono": "📶",
+      "nombre": "Señal WiFi",
+      "unicode": "&amp;#x1F4F6;"
+    },
+    {
+      "icono": "🔰",
+      "nombre": "Señalador",
+      "unicode": "&amp;#x1F530;"
+    },
+    {
+      "icono": "👁️‍🗨️",
+      "nombre": "Sensor cognitivo",
+      "unicode": "&amp;#x1F441;&amp;#xFE0F;&amp;#x200D;&amp;#x1F5E8;&amp;#xFE0F;"
+    },
+    {
+      "icono": "⚙️",
+      "nombre": "Sensor de aprendizaje automático",
+      "unicode": "&amp;#x2699;&amp;#xFE0F;"
+    },
+    {
+      "icono": "🌍",
+      "nombre": "Sensor de contexto",
+      "unicode": "&amp;#x1F30D;"
+    },
+    {
+      "icono": "💓",
+      "nombre": "Sensor de emociones",
+      "unicode": "&amp;#x1F493;"
+    },
+    {
+      "icono": "🔊",
+      "nombre": "Sensor de voz inteligente",
+      "unicode": "&amp;#x1F50A;"
+    },
+    {
+      "icono": "🐍",
+      "nombre": "Serpiente",
+      "unicode": "&amp;#x1F40D;"
+    },
+    {
+      "icono": "⌂",
+      "nombre": "Servidor",
+      "unicode": "&amp;#x2302;"
+    },
+    {
+      "icono": "🖥️",
+      "nombre": "Servidor",
+      "unicode": "&amp;#x1F5A5;"
+    },
+    {
+      "icono": "❯",
+      "nombre": "Shell / Bash",
+      "unicode": "&amp;#x276F;"
+    },
+    {
+      "icono": "❯",
+      "nombre": "Shell / Bash",
+      "unicode": "&amp;#x276F;"
+    },
+    {
+      "icono": "σ",
+      "nombre": "Sigma",
+      "unicode": "&amp;#x03C3;"
+    },
+    {
+      "icono": "❗",
+      "nombre": "Signo de exclamación",
+      "unicode": "&amp;#x2757;"
+    },
+    {
+      "icono": "❓",
+      "nombre": "Signo de interrogación",
+      "unicode": "&amp;#x2753;"
+    },
+    {
+      "icono": "÷",
+      "nombre": "Signo dividir",
+      "unicode": "&amp;#x00F7;"
+    },
+    {
+      "icono": "÷",
+      "nombre": "Signo dividir",
+      "unicode": "&amp;#x00F7;"
+    },
+    {
+      "icono": "+",
+      "nombre": "Signo más",
+      "unicode": "&amp;#x002B;"
+    },
+    {
+      "icono": "−",
+      "nombre": "Signo menos",
+      "unicode": "&amp;#x2212;"
+    },
+    {
+      "icono": "×",
+      "nombre": "Signo multiplicar",
+      "unicode": "&amp;#x00D7;"
+    },
+    {
+      "icono": "×",
+      "nombre": "Signo multiplicar",
+      "unicode": "&amp;#x00D7;"
+    },
+    {
+      "icono": "−",
+      "nombre": "Signo resta",
+      "unicode": "&amp;#x2212;"
+    },
+    {
+      "icono": "−",
+      "nombre": "Signo resta",
+      "unicode": "&amp;#x2212;"
+    },
+    {
+      "icono": "+",
+      "nombre": "Signo suma",
+      "unicode": "&amp;#x002B;"
+    },
+    {
+      "icono": "+",
+      "nombre": "Signo suma",
+      "unicode": "&amp;#x002B;"
+    },
+    {
+      "icono": "⏭",
+      "nombre": "Siguiente pista",
+      "unicode": "&amp;#x23ED;"
+    },
+    {
+      "icono": "⚠️",
+      "nombre": "Símbolo de advertencia",
+      "unicode": "&amp;#x26A0;&amp;#xFE0F;"
+    },
+    {
+      "icono": "⚖️",
+      "nombre": "Sistema de toma de decisiones",
+      "unicode": "&amp;#x2696;&amp;#xFE0F;"
+    },
+    {
+      "icono": "👨‍💻",
+      "nombre": "Sistema experto",
+      "unicode": "&amp;#x1F468;&amp;#x200D;&amp;#x1F4BB;"
+    },
+    {
+      "icono": "✉️",
+      "nombre": "Sobre",
+      "unicode": "&amp;#x2709;"
+    },
+    {
+      "icono": "📩",
+      "nombre": "Sobre cerrado con flecha",
+      "unicode": "&amp;#x1F4E9;"
+    },
+    {
+      "icono": "✉️",
+      "nombre": "Sobre con carta",
+      "unicode": "&amp;#x2709;&amp;#xFE0F;"
+    },
+    {
+      "icono": "📨",
+      "nombre": "Sobre con flecha",
+      "unicode": "&amp;#x1F4E8;"
+    },
+    {
+      "icono": "✉",
+      "nombre": "Sobre de correo",
+      "unicode": "&amp;#x2709;"
+    },
+    {
+      "icono": "📨",
+      "nombre": "Sobre enviado",
+      "unicode": "&amp;#x1F4E8;"
+    },
+    {
+      "icono": "☀",
+      "nombre": "Sol",
+      "unicode": "&amp;#x2600;"
+    },
+    {
+      "icono": "😊",
+      "nombre": "Sonrisa",
+      "unicode": "&amp;#x1F60A;"
+    },
+    {
+      "icono": "≣",
+      "nombre": "SQL",
+      "unicode": "&amp;#x2263;"
+    },
+    {
+      "icono": "≣",
+      "nombre": "SQL",
+      "unicode": "&amp;#x2263;"
+    },
+    {
+      "icono": "⊂",
+      "nombre": "Subconjunto",
+      "unicode": "&amp;#x2282;"
+    },
+    {
+      "icono": "⊆",
+      "nombre": "Subconjunto o igual",
+      "unicode": "&amp;#x2286;"
+    },
+    {
+      "icono": "₋",
+      "nombre": "Subíndice",
+      "unicode": "&amp;#x208B;"
+    },
+    {
+      "icono": "_",
+      "nombre": "Subrayado",
+      "unicode": "&amp;#x005F;"
+    },
+    {
+      "icono": "🖊️",
+      "nombre": "Subrayado",
+      "unicode": "&amp;#x1F58A;"
+    },
+    {
+      "icono": "+",
+      "nombre": "Suma",
+      "unicode": "&amp;#x002B;"
+    },
+    {
+      "icono": "∑",
+      "nombre": "Suma (sumatoria)",
+      "unicode": "&amp;#x2211;"
+    },
+    {
+      "icono": "∑",
+      "nombre": "Suma de probabilidades",
+      "unicode": "&amp;#x2211;"
+    },
+    {
+      "icono": "✚",
+      "nombre": "Sumar",
+      "unicode": "&amp;#x271A;"
+    },
+    {
+      "icono": "∑",
+      "nombre": "Sumatoria",
+      "unicode": "&amp;#x2211;"
+    },
+    {
+      "icono": "⊃",
+      "nombre": "Superconjunto",
+      "unicode": "&amp;#x2283;"
+    },
+    {
+      "icono": "⊇",
+      "nombre": "Superconjunto o igual",
+      "unicode": "&amp;#x2287;"
+    },
+    {
+      "icono": "⁺",
+      "nombre": "Superíndice",
+      "unicode": "&amp;#x207A;"
+    },
+    {
+      "icono": "🍣",
+      "nombre": "Sushi",
+      "unicode": "&amp;#x1F363;"
+    },
+    {
+      "icono": "➜",
+      "nombre": "Swift",
+      "unicode": "&amp;#x279C;"
+    },
+    {
+      "icono": "➜",
+      "nombre": "Swift Server",
+      "unicode": "&amp;#x279C;"
+    },
+    {
+      "icono": "❌",
+      "nombre": "Tachar texto",
+      "unicode": "&amp;#x274C;"
+    },
+    {
+      "icono": "🌮",
+      "nombre": "Taco",
+      "unicode": "&amp;#x1F32E;"
+    },
+    {
+      "icono": "🏰",
+      "nombre": "Taj Mahal",
+      "unicode": "&amp;#x1F3F0;"
+    },
+    {
+      "icono": "🥁",
+      "nombre": "Tambor",
+      "unicode": "&amp;#x1F941;"
+    },
+    {
+      "icono": "💾",
+      "nombre": "Tarjeta de memoria",
+      "unicode": "&amp;#x1F4BE;"
+    },
+    {
+      "icono": "💳",
+      "nombre": "Tarjeta SD",
+      "unicode": "&amp;#x1F4B3;"
+    },
+    {
+      "icono": "🍵",
+      "nombre": "Taza de té",
+      "unicode": "&amp;#x1F375;"
+    },
+    {
+      "icono": "🍵",
+      "nombre": "Té",
+      "unicode": "&amp;#x1F375;"
+    },
+    {
+      "icono": "⌨️",
+      "nombre": "Teclado",
+      "unicode": "&amp;#x2328;&amp;#xFE0F;"
+    },
+    {
+      "icono": "⌨️",
+      "nombre": "Teclado de Windows",
+      "unicode": "&amp;#x2328;"
+    },
+    {
+      "icono": "☎",
+      "nombre": "Teléfono",
+      "unicode": "&amp;#x260E;"
+    },
+    {
+      "icono": "☎️",
+      "nombre": "Teléfono fijo",
+      "unicode": "&amp;#x260E;&amp;#xFE0F;"
+    },
+    {
+      "icono": "📞",
+      "nombre": "Teléfono inalámbrico",
+      "unicode": "&amp;#x1F4DE;"
+    },
+    {
+      "icono": "📱",
+      "nombre": "Teléfono móvil",
+      "unicode": "&amp;#x1F4F1;"
+    },
+    {
+      "icono": "🔭",
+      "nombre": "Telescopio",
+      "unicode": "&amp;#x1F52D;"
+    },
+    {
+      "icono": "📺",
+      "nombre": "Televisor",
+      "unicode": "&amp;#x1F4FA;"
+    },
+    {
+      "icono": "🎾",
+      "nombre": "Tenis",
+      "unicode": "&amp;#x1F3BE;"
+    },
+    {
+      "icono": "🎨",
+      "nombre": "Terapia Ocupacional",
+      "unicode": "&amp;#x1F3A8;"
+    },
+    {
+      "icono": "💻",
+      "nombre": "Terminal de comandos (CMD, PowerShell)",
+      "unicode": "&amp;#x1F4BB;"
+    },
+    {
+      "icono": "🌡️",
+      "nombre": "Termómetro",
+      "unicode": "&amp;#x1F321;&amp;#xFE0F;"
+    },
+    {
+      "icono": "☕",
+      "nombre": "Tetera",
+      "unicode": "&amp;#x2615;"
+    },
+    {
+      "icono": "🦈",
+      "nombre": "Tiburón",
+      "unicode": "&amp;#x1F988;"
+    },
+    {
+      "icono": "🐯",
+      "nombre": "Tigre",
+      "unicode": "&amp;#x1F42F;"
+    },
+    {
+      "icono": "✂️",
+      "nombre": "Tijeras",
+      "unicode": "&amp;#x2702;&amp;#xFE0F;"
+    },
+    {
+      "icono": "🔵",
+      "nombre": "Tinta azul",
+      "unicode": "&amp;#x1F535;"
+    },
+    {
+      "icono": "⚫",
+      "nombre": "Tinta negra",
+      "unicode": "&amp;#x26AB;"
+    },
+    {
+      "icono": "🔩",
+      "nombre": "Tornillo y tuerca",
+      "unicode": "&amp;#x1F529;"
+    },
+    {
+      "icono": "🗼",
+      "nombre": "Torre Eiffel",
+      "unicode": "&amp;#x1F5FC;"
+    },
+    {
+      "icono": "🐢",
+      "nombre": "Tortuga",
+      "unicode": "&amp;#x1F422;"
+    },
+    {
+      "icono": "🌍",
+      "nombre": "Traducir documento",
+      "unicode": "&amp;#x1F30D;"
+    },
+    {
+      "icono": "♣",
+      "nombre": "Trébol",
+      "unicode": "&amp;#x2663;"
+    },
+    {
+      "icono": "🍀",
+      "nombre": "Trébol de cuatro hojas",
+      "unicode": "&amp;#x1F340;"
+    },
+    {
+      "icono": "🚆",
+      "nombre": "Tren",
+      "unicode": "&amp;#x1F686;"
+    },
+    {
+      "icono": "⋯",
+      "nombre": "Tres puntos",
+      "unicode": "&amp;#x22EF;"
+    },
+    {
+      "icono": "⋯",
+      "nombre": "Tres puntos",
+      "unicode": "&amp;#x22EF;"
+    },
+    {
+      "icono": "⋯",
+      "nombre": "Tres puntos horizontal",
+      "unicode": "&amp;#x22EF;"
+    },
+    {
+      "icono": "⋮",
+      "nombre": "Tres puntos vertical",
+      "unicode": "&amp;#x22EE;"
+    },
+    {
+      "icono": "△",
+      "nombre": "Triángulo",
+      "unicode": "&amp;#x25B3;"
+    },
+    {
+      "icono": "▼",
+      "nombre": "Triángulo abajo",
+      "unicode": "&amp;#x25BC;"
+    },
+    {
+      "icono": "▼",
+      "nombre": "Triángulo abajo",
+      "unicode": "&amp;#x25BC;"
+    },
+    {
+      "icono": "▲",
+      "nombre": "Triángulo arriba",
+      "unicode": "&amp;#x25B2;"
+    },
+    {
+      "icono": "▲",
+      "nombre": "Triángulo arriba",
+      "unicode": "&amp;#x25B2;"
+    },
+    {
+      "icono": "▶",
+      "nombre": "Triángulo derecha",
+      "unicode": "&amp;#x25B6;"
+    },
+    {
+      "icono": "▶",
+      "nombre": "Triángulo derecha",
+      "unicode": "&amp;#x25B6;"
+    },
+    {
+      "icono": "▶",
+      "nombre": "Triángulo derecha",
+      "unicode": "&amp;#x25B6;"
+    },
+    {
+      "icono": "◀",
+      "nombre": "Triángulo izquierda",
+      "unicode": "&amp;#x25C0;"
+    },
+    {
+      "icono": "◀",
+      "nombre": "Triángulo izquierda",
+      "unicode": "&amp;#x25C0;"
+    },
+    {
+      "icono": "∭",
+      "nombre": "Triple integral",
+      "unicode": "&amp;#x222D;"
+    },
+    {
+      "icono": "🎺",
+      "nombre": "Trombón",
+      "unicode": "&amp;#x1F3BA;"
+    },
+    {
+      "icono": "🧪",
+      "nombre": "Tubo de ensayo",
+      "unicode": "&amp;#x1F9EA;"
+    },
+    {
+      "icono": "🔩",
+      "nombre": "Tuerca y perno",
+      "unicode": "&amp;#x1F529;"
+    },
+    {
+      "icono": "∴",
+      "nombre": "TypeScript",
+      "unicode": "&amp;#x2234;"
+    },
+    {
+      "icono": "∷",
+      "nombre": "TypeScript1",
+      "unicode": "&amp;#x2237;"
+    },
+    {
+      "icono": "💽",
+      "nombre": "Unidad de disco duro",
+      "unicode": "&amp;#x1F4BD;"
+    },
+    {
+      "icono": "🎮",
+      "nombre": "Unidad de procesamiento gráfico (GPU)",
+      "unicode": "&amp;#x1F3AE;"
+    },
+    {
+      "icono": "🧩",
+      "nombre": "Unidad de procesamiento neuronal (NPU)",
+      "unicode": "&amp;#x1F9E9;"
+    },
+    {
+      "icono": "∪",
+      "nombre": "Unión de conjuntos",
+      "unicode": "&amp;#x222A;"
+    },
+    {
+      "icono": "👤",
+      "nombre": "Usuario",
+      "unicode": "&amp;#x1F464;"
+    },
+    {
+      "icono": "👥",
+      "nombre": "Usuarios",
+      "unicode": "&amp;#x1F465;"
+    },
+    {
+      "icono": "🐄",
+      "nombre": "Vaca",
+      "unicode": "&amp;#x1F404;"
+    },
+    {
+      "icono": "∅",
+      "nombre": "Vaciar",
+      "unicode": "&amp;#x2205;"
+    },
+    {
+      "icono": "∅",
+      "nombre": "Vacío",
+      "unicode": "&amp;#x2205;"
+    },
+    {
+      "icono": "𝑥",
+      "nombre": "Variable",
+      "unicode": "&amp;#x1D465;"
+    },
+    {
+      "icono": "🪔",
+      "nombre": "Velador / Luz",
+      "unicode": "&amp;#x1FA94;"
+    },
+    {
+      "icono": "📝",
+      "nombre": "Ver encabezado y pie de página",
+      "unicode": "&amp;#x1F4DD;"
+    },
+    {
+      "icono": "📹",
+      "nombre": "Videocámara",
+      "unicode": "&amp;#x1F4F9;"
+    },
+    {
+      "icono": "📼",
+      "nombre": "Videocámara antigua",
+      "unicode": "&amp;#x1F4FC;"
+    },
+    {
+      "icono": "•",
+      "nombre": "Viñeta",
+      "unicode": "&amp;#x2022;"
+    },
+    {
+      "icono": "🎻",
+      "nombre": "Violín",
+      "unicode": "&amp;#x1F3BB;"
+    },
+    {
+      "icono": "🦠",
+      "nombre": "Virus",
+      "unicode": "&amp;#x1F9A0;"
+    },
+    {
+      "icono": "📖",
+      "nombre": "Vista de lectura",
+      "unicode": "&amp;#x1F4D6;"
+    },
+    {
+      "icono": "🔍",
+      "nombre": "Vista previa de impresión",
+      "unicode": "&amp;#x1F50D;"
+    },
+    {
+      "icono": "🖥️",
+      "nombre": "Visual Studio",
+      "unicode": "&amp;#x1F5A5;"
+    },
+    {
+      "icono": "🏐",
+      "nombre": "Voleibol",
+      "unicode": "&amp;#x1F3D0;"
+    },
+    {
+      "icono": "📘",
+      "nombre": "Volumen especial",
+      "unicode": "&amp;#x1F4D8;"
+    },
+    {
+      "icono": "⌬",
+      "nombre": "WebAssembly",
+      "unicode": "&amp;#x232C;"
+    },
+    {
+      "icono": "🎮",
+      "nombre": "Xbox (de Microsoft)",
+      "unicode": "&amp;#x1F3AE;"
+    },
+    {
+      "icono": "</>",
+      "nombre": "XML",
+      "unicode": "&amp;#x003C;&amp;#x002F;&amp;#x003E;"
+    },
+    {
+      "icono": "🥕",
+      "nombre": "Zanahoria",
+      "unicode": "&amp;#x1F955;"
+    },
+    {
+      "icono": "🦊",
+      "nombre": "Zorro",
+      "unicode": "&amp;#x1F98A;"
+    }
+  ]
+}
